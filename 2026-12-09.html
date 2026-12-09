@@ -1,0 +1,2422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<!-- Google tag (gtag.js) — GA4 + Consent Mode v2 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PJD0ZZHN1G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'granted'
+  });
+
+  gtag('consent', 'default', {
+    'analytics_storage': 'denied',
+    'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','GB','CH','IS','LI','NO']
+  });
+
+  gtag('js', new Date());
+  gtag('config', 'G-PJD0ZZHN1G');
+</script>
+
+<title>Sound Signal — Wednesday, December 9, 2026</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=JetBrains+Mono:wght@400;500;700&family=Cormorant+Garamond:ital,wght@1,500&family=Instrument+Serif:ital@0;1&display=swap" />
+
+<style>
+  /* ============================================================
+     Sound Signal × Morning Brief — pass 3, built off style guide v1
+     ============================================================ */
+
+  :root {
+    /* Semantic palette */
+    --page:           #f1ede2;
+    --surface:        #f6f2e6;
+    --surface-warm:   #e9e3d2;
+    --ink:            #15171a;
+    --ink-mid:        #3a3d44;
+    --ink-light:      #7a7d85;
+    --ink-faint:      #b6b8be;
+    --rule:           #d4cfbe;
+    --accent:         #1d3a8a;
+    --accent-soft:    #dde3f2;
+    --secondary:      #e3492c;
+    --secondary-soft: #f7dccc;
+    --on-accent:      #f6f2e6;
+
+    /* Brand accent (Sound Signal) */
+    --signal-blue:    #1B3CFF;
+    --ember:          #E5573B;
+    --hi-vis-yellow:  #EBEC68;
+    --lime:           #97C617;
+    --lavender:       #C0A8F2;
+    --magenta:        #C8378E;
+    --navy:           #1F2C4A;
+    --lattice-green:  #C8E891;
+
+    /* Type stack */
+    --f-sans:        'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    --f-display:     'Inter Tight', 'Inter', sans-serif;
+    --f-serif:       'Source Serif 4', Georgia, serif;
+    --f-serif-quote: 'Cormorant Garamond', 'Source Serif 4', Georgia, serif;
+    --f-mono:        'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace;
+
+    /* Radius scale (small) */
+    --r-chip:   2px;
+    --r-button: 3px;
+    --r-card:   4px;
+    --r-pill:   999px;
+
+    /* Layout — fluid: viewport-wide content with min/max gutters */
+    --slice-w:  1100px; /* legacy reference; layout is now fluid */
+    --slice-pad: clamp(20px, 5vw, 70px);
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--page);
+    color: var(--ink-mid);
+    font-family: var(--f-sans);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  a { color: inherit; text-decoration: none; }
+  a:hover { color: var(--accent); }
+
+  /* ============================================================
+     SLICE WRAPPER (1100px fixed)
+     ============================================================ */
+  .slice-inner {
+    max-width: var(--slice-w);
+    margin: 0 auto;
+  }
+
+  /* ============================================================
+     MASTHEAD (full-bleed, Signal Blue, sparkle-cross lattice)
+     ============================================================ */
+  .slice-masthead {
+    background: var(--accent);
+    color: var(--on-accent);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  /* sparkle-cross lattice — two radial fades blooming in the empty
+     pockets between brand cluster and right-side controls */
+  .slice-masthead::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'><g fill='%23C8E891' fill-opacity='0.95'><rect x='17' y='6' width='2' height='24'/><rect x='6' y='17' width='24' height='2'/><circle cx='18' cy='18' r='2.2'/></g></svg>");
+    background-size: 36px 36px;
+    background-position: center;
+    opacity: 0.38;
+    -webkit-mask-image:
+      radial-gradient(ellipse 26% 70% at 58% 50%, #000 0%, #000 35%, transparent 85%),
+      radial-gradient(ellipse 14% 55% at 84% 50%, #000 0%, #000 30%, transparent 85%);
+    -webkit-mask-composite: source-over;
+    mask-image:
+      radial-gradient(ellipse 26% 70% at 58% 50%, #000 0%, #000 35%, transparent 85%),
+      radial-gradient(ellipse 14% 55% at 84% 50%, #000 0%, #000 30%, transparent 85%);
+    mask-composite: add;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .masthead-inner {
+    padding: 16px var(--slice-pad);
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    column-gap: 24px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Brand cluster: dots + wordmark + tagline, all horizontal */
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+  .ss-dots {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .ss-dots i {
+    width: 11px; height: 11px;
+    border-radius: 50%;
+    display: block;
+  }
+  /* Order: ember → hi-vis yellow → lime → cream
+     (original signal-blue dot suppressed because it would vanish on blue) */
+  .ss-dots i:nth-child(1) { background: var(--ember); }
+  .ss-dots i:nth-child(2) { background: var(--hi-vis-yellow); }
+  .ss-dots i:nth-child(3) { background: var(--lime); }
+  .ss-dots i:nth-child(4) { background: var(--on-accent); }
+
+  .ss-wordmark {
+    font-family: var(--f-display);
+    font-weight: 500;
+    font-size: 56px;
+    line-height: 1;
+    letter-spacing: -0.045em;
+    color: var(--on-accent);
+    white-space: nowrap;
+  }
+  .ss-wordmark .ss-period { color: var(--on-accent); }
+
+  .tagline {
+    font-family: var(--f-mono);
+    font-weight: 400;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    line-height: 1.3;
+    text-transform: uppercase;
+    color: color-mix(in oklab, var(--on-accent) 75%, transparent);
+    max-width: 22ch;
+    align-self: center;
+  }
+
+  /* Right-side masthead controls */
+  .masthead-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  .nav-about {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    display: inline-block;
+    padding: 8px 18px;
+    background: var(--on-accent);
+    color: var(--ink);
+    border: 1.5px solid var(--on-accent);
+    border-radius: var(--r-button);
+    cursor: pointer;
+    transition: background 0.12s ease, color 0.12s ease;
+  }
+  .nav-about:hover { background: var(--ink); color: var(--on-accent); }
+
+  .btn-ghost {
+    font-family: var(--f-mono);
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 0;
+    text-transform: lowercase;
+    padding: 6px 12px;
+    background: transparent;
+    color: var(--on-accent);
+    border: 1.5px dashed rgba(241, 237, 226, 0.55);
+    border-radius: var(--r-button);
+    cursor: pointer;
+    transition: border-color 0.12s ease, background 0.12s ease;
+  }
+  .btn-ghost:hover {
+    border-color: var(--on-accent);
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  /* ============================================================
+     SECTION NAV (scroll-jump)
+     ============================================================ */
+  .slice-nav {
+    background: var(--surface);
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--rule);
+    position: sticky;
+    top: 96px;       /* below masthead */
+    z-index: 49;
+  }
+  .slice-nav-inner {
+    padding: 0 var(--slice-pad);
+    display: flex;
+    justify-content: center;
+    gap: 0;
+  }
+  .nav-item {
+    font-family: var(--f-mono);
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 0;
+    text-transform: lowercase;
+    color: var(--ink-mid);
+    padding: 11px 18px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.12s ease, border-color 0.12s ease;
+    white-space: nowrap;
+  }
+  .nav-item:hover { color: var(--accent); }
+  .nav-item.active {
+    color: var(--accent);
+    font-weight: 600;
+    border-bottom-color: var(--accent);
+  }
+
+  /* ============================================================
+     SLICE BODY GRID — 220 · 1fr · 240
+     ============================================================ */
+  .slice-body {
+    padding: 0 var(--slice-pad);
+    display: grid;
+    grid-template-columns: 220px 1fr 240px;
+    column-gap: 0;
+    align-items: start;
+  }
+
+  /* ============================================================
+     RAILS
+     ============================================================ */
+  .rail {
+    background: var(--surface-warm);
+    font-size: 14px;
+    position: sticky;
+    top: 134px;      /* below masthead + nav */
+    max-height: calc(100vh - 150px);
+    overflow-y: auto;
+  }
+  .rail-left  { border-right: 1px solid var(--rule); }
+  .rail-right { border-left:  1px solid var(--rule); }
+
+  .rail-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 18px 12px;
+    background: var(--surface);
+    border-bottom: 2px solid var(--accent);
+  }
+  .rail-header--secondary { border-bottom-color: var(--secondary); }
+  .rail-icon {
+    width: 28px; height: 28px;
+    flex: 0 0 28px;
+    display: block;
+    object-fit: contain;
+  }
+  .rail-title {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1;
+    letter-spacing: -0.01em;
+    text-transform: lowercase;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+  .rail-item {
+    padding: 11px 18px;
+    border-bottom: 1px solid var(--rule);
+    background: var(--surface-warm);
+    transition: background 0.12s ease;
+  }
+  .rail-item:last-of-type { border-bottom: none; }
+  .rail-item:hover { background: var(--surface); }
+
+  .rail-headline {
+    display: block;
+    font-family: var(--f-sans);
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .rail-headline:hover { color: var(--accent); }
+  .rail-source {
+    font-family: var(--f-sans);
+    font-weight: 700;
+    font-size: 9px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin-bottom: 6px;
+  }
+  .rail-blurb {
+    font-family: var(--f-sans);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--ink-mid);
+    margin: 8px 0 0;
+  }
+
+  /* Tag pill — rail variant */
+  .tag {
+    display: inline-block;
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border: 1px solid var(--ink);
+    border-radius: var(--r-button);
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+  .tag--secondary {
+    background: var(--secondary);
+    color: var(--ink);
+  }
+
+  .rail-see-more {
+    display: block;
+    padding: 11px 18px;
+    font-family: var(--f-mono);
+    font-size: 10px;
+    color: var(--ink-light);
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  /* Pull quote — right rail variant */
+  .rail-pullquote {
+    padding: 16px 18px 18px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .rail-pullquote blockquote {
+    font-family: var(--f-serif-quote);
+    font-style: italic;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 1.3;
+    letter-spacing: -0.005em;
+    color: var(--ink);
+    margin: 0 0 10px;
+  }
+  .rail-pullquote cite {
+    font-family: var(--f-sans);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 9px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+  }
+
+  /* ============================================================
+     CENTER COLUMN
+     ============================================================ */
+  .center {
+    padding: 28px 32px 36px;
+    background: transparent;
+    min-width: 0;
+  }
+
+  /* Section bar — "Today's Top Reads" */
+  .section-bar {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    column-gap: 14px;
+    align-items: center;
+    padding: 14px 14px 14px 0;
+    border-bottom: 2px solid var(--ink);
+    margin-bottom: 22px;
+  }
+  .section-bar::before {
+    content: "";
+    width: 38px; height: 38px;
+    border: 1.5px solid var(--ink);
+    border-radius: var(--r-card);
+    background:
+      radial-gradient(var(--secondary) 1.2px, transparent 1.6px) 0 0 / 6px 6px,
+      var(--surface);
+  }
+  .section-bar-title {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .section-bar-sub {
+    font-family: var(--f-sans);
+    font-weight: 600;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+  }
+
+  /* Cover slot (NEW — 21:9 image + ember label + descriptor) */
+  .cover-slot { margin-bottom: 26px; }
+  .cover-link { display: block; }   /* cover image links to its article — block so the anchor wraps the image cleanly */
+  .cover-image {
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    object-fit: cover;     /* crop image to fit the 21:9 frame without distortion */
+    object-position: center top;  /* anchor crop to the top so subjects' faces stay in frame */
+    background: var(--ink);
+    border: 2px solid var(--ink);
+    display: block;
+  }
+  .cover-caption {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    padding: 12px 0 14px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .cover-kicker-label {
+    background: var(--secondary);
+    color: var(--ink);
+    border: 1.5px solid var(--ink);
+    border-radius: var(--r-chip);
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 4px 9px;
+    flex: 0 0 auto;
+  }
+  .cover-feature {
+    font-family: var(--f-sans);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  .cover-feature em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--ink);
+  }
+
+  /* Hero (cover layout) */
+  .hero { padding: 18px 0 26px; border-bottom: 1px solid var(--rule); }
+  .hero-title {
+    font-family: var(--f-sans);
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    margin: 0 0 14px;
+    text-wrap: pretty;
+  }
+  .hero-dek {
+    font-family: var(--f-sans);
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--ink-mid);
+    margin: 0 0 16px;
+    max-width: 100ch;
+  }
+  .hero-meta {
+    padding-top: 12px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--f-mono);
+  }
+  .hero-kicker {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+  }
+  .hero-tag {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: var(--secondary);
+    color: var(--ink);
+    border: 1.5px solid var(--ink);
+    border-radius: var(--r-chip);
+    padding: 3px 8px;
+  }
+  .hero-read {
+    margin-left: auto;
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  /* Also row — two-column companion reads */
+  .also-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding: 22px 0 8px;
+  }
+  .also {
+    padding-left: 14px;
+    border-left: 2px solid var(--accent);
+  }
+  .also-meta {
+    font-family: var(--f-sans);
+    font-weight: 700;
+    font-size: 9px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin-bottom: 8px;
+  }
+  .also-title {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin: 0 0 8px;
+  }
+  .also-dek {
+    font-family: var(--f-sans);
+    font-weight: 400;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: var(--ink-mid);
+    margin: 0 0 10px;
+  }
+  .also-read {
+    font-family: var(--f-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  /* ============================================================
+     NUMBERED SECTIONS — Option C + refinements
+     L-frame: 4px top + left border in section's color (ember for
+     culture, signal blue for industry/tech). Section-header gets
+     a tinted strip for header-body hierarchy. End marker closes
+     each section with a 1px ink rule + section counter at right.
+     ============================================================ */
+  .center { counter-reset: section; }
+  .numbered-section {
+    border-top: 4px solid var(--secondary);
+    border-left: 4px solid var(--secondary);
+    padding: 0 0 18px 18px;
+    margin-top: 44px;
+    counter-increment: section;
+    /* Sticky-nav stack is 134px (masthead 96 + slice-nav ~38). Add ~22px
+       breathing room above the section header so nav-anchor jumps don't
+       land flush against the bottom edge of the nav. */
+    scroll-margin-top: 156px;
+  }
+  .numbered-section--cool {
+    border-top-color: var(--accent);
+    border-left-color: var(--accent);
+  }
+  .numbered-section:first-of-type { margin-top: 36px; }
+
+  .section-header {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    column-gap: 14px;
+    align-items: center;
+    background: var(--surface-warm);
+    padding: 14px 18px 12px;
+    border-bottom: 2px solid var(--ink);
+    margin: 0 0 18px -18px;
+  }
+
+  .numbered-section::after {
+    content: "/ end / " counter(section, decimal-leading-zero);
+    display: block;
+    text-align: right;
+    font-family: var(--f-mono);
+    font-weight: 500;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: lowercase;
+    color: var(--ink-light);
+    border-top: 1px solid var(--ink);
+    padding: 10px 18px 0 18px;
+    margin: 22px 0 0 -18px;
+  }
+
+  /* See-more toggle: sections default to 2 visible stories; click expands up to 4.
+     Bolder chip treatment — color tracks the section's frame color. */
+  .section-expand {
+    display: block;
+    margin: 22px auto 6px;
+    padding: 4px 12px;
+    background: var(--secondary);
+    color: var(--ink);
+    border: 1.5px solid var(--ink);
+    border-radius: var(--r-button);
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.12s ease, color 0.12s ease;
+  }
+  .section-expand:hover {
+    background: var(--ink);
+    color: var(--on-accent);
+  }
+  .numbered-section--cool .section-expand {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+  .numbered-section--cool .section-expand:hover {
+    background: var(--ink);
+  }
+  /* Hide 3rd+ story by default; reveal when section is expanded */
+  .numbered-section > article.story:nth-of-type(n+3) { display: none; }
+  .numbered-section.expanded > article.story:nth-of-type(n+3) { display: block; }
+  .section-num {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 1;
+    color: var(--on-accent);
+    background: var(--accent);
+    border-radius: var(--r-button);
+    padding: 2px 10px;
+  }
+  .section-title {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  /* Section tag — colors INVERTED from rail tag (per guide) */
+  .section-tag {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border: 1.5px solid var(--ink);
+    border-radius: var(--r-button);
+    background: var(--secondary);
+    color: var(--ink);
+  }
+  .section-tag--secondary {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+
+  /* Story (long-form section item) */
+  .story {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .story:last-child { border-bottom: none; }
+  .story-meta {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 8px;
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-mid);
+  }
+  .story-source {
+    background: var(--ink);
+    color: var(--on-accent);
+    padding: 3px 8px;
+    border-radius: var(--r-chip);
+  }
+  .story-title {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.28;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin: 0 0 8px;
+  }
+  /* Title anchors inherit the heading's style; hover swaps to the accent. */
+  .story-title a,
+  .hero-title a,
+  .also-title a,
+  .rec-via a { color: inherit; text-decoration: none; }
+  .story-title a:hover,
+  .hero-title a:hover,
+  .also-title a:hover,
+  .rec-via a:hover { color: var(--accent); }
+
+  /* Music News rail see-more: items 5-10 hidden until .rail.expanded; the
+     button rendered by render_music_news_rail_v3 toggles the parent rail. */
+  .rail-item--extra { display: none; }
+  .rail.expanded .rail-item--extra { display: block; }
+  .rail-see-more {
+    display: block;
+    margin: 8px 0 0;
+    padding: 6px 10px;
+    background: transparent;
+    border: 1px solid var(--ink);
+    border-radius: var(--r-chip);
+    font-family: var(--f-mono);
+    font-size: 10px;
+    font-weight: 500;
+    text-transform: lowercase;
+    color: var(--ink);
+    cursor: pointer;
+    transition: color 0.12s ease, border-color 0.12s ease;
+  }
+  .rail-see-more:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* Click-to-play music-rec overlay. The wrap is the only thing in the
+     .rec-feature-video container until click; JS replaces it with a fresh
+     iframe carrying autoplay=1 in its initial src (see template <script>). */
+  .rec-overlay-wrap {
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+  }
+  .rec-overlay-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .rec-play-icon {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 48px;
+    line-height: 1;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+    pointer-events: none;
+    transition: transform 0.15s ease;
+  }
+  .rec-overlay-wrap:hover .rec-play-icon { transform: scale(1.08); }
+  .story-dek {
+    font-family: var(--f-sans);
+    font-weight: 400;
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: var(--ink-mid);
+    margin: 0 0 10px;
+  }
+  .story-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .story-cta {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  /* Rec card (music recommendation) */
+  .rec-card {
+    border: 1.5px solid var(--ink);
+    border-radius: var(--r-card);
+    padding: 16px 18px;
+    background: var(--surface);
+    box-shadow: 4px 4px 0 var(--accent);
+  }
+  .rec-card--secondary { box-shadow: 4px 4px 0 var(--secondary); }
+  .rec-num {
+    font-family: var(--f-mono);
+    font-size: 9px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 8px;
+  }
+  .rec-artist {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    color: var(--ink);
+    margin: 0 0 4px;
+  }
+  .rec-track {
+    font-family: var(--f-mono);
+    font-weight: 400;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink-mid);
+    margin: 0 0 10px;
+  }
+  .rec-genre {
+    display: inline-block;
+    font-family: var(--f-mono);
+    font-weight: 400;
+    font-size: 10px;
+    letter-spacing: 0.05em;
+    background: var(--ink);
+    color: var(--on-accent);
+    padding: 3px 8px;
+    border-radius: var(--r-chip);
+    margin-bottom: 10px;
+  }
+  .rec-blurb {
+    font-family: var(--f-sans);
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--ink-mid);
+    margin: 0 0 14px;
+  }
+  .rec-foot {
+    padding-top: 9px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .rec-source {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 9px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+  }
+
+  /* Music rec — single curated card (video stacked, info below) */
+  .rec-feature {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-top: 18px;
+  }
+  .rec-feature-video {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: var(--ink);
+    border: 2px solid var(--ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.35);
+    font-family: var(--f-mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .rec-feature-video::after {
+    content: "✦";
+    position: absolute;
+    top: -6px; right: -6px;
+    width: 16px; height: 16px;
+    background: var(--ember);
+    color: var(--ink);
+    font-size: 11px;
+    line-height: 16px;
+    text-align: center;
+    border: 1.5px solid var(--ink);
+  }
+  .rec-duration {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: var(--ink);
+    color: var(--on-accent);
+    font-family: var(--f-mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    padding: 3px 8px;
+    border-radius: var(--r-chip);
+  }
+  .rec-title {
+    font-family: var(--f-sans);
+    font-weight: 800;
+    font-size: 22px;
+    line-height: 1.25;
+    letter-spacing: -0.018em;
+    color: var(--ink);
+    margin: 0 0 6px;
+  }
+  .rec-via {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--secondary);
+    margin: 0 0 14px;
+  }
+  .numbered-section--cool .rec-via { color: var(--accent); }
+  .rec-feature .rec-blurb {
+    font-size: 15px;
+    margin: 0;
+  }
+
+  /* ============================================================
+     FOOTER (full-bleed, Signal Blue)
+     ============================================================ */
+  .slice-footer {
+    background: var(--accent);
+    color: var(--on-accent);
+    margin-top: 48px;
+  }
+  .footer-inner {
+    padding: 16px var(--slice-pad);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  .pub {
+    font-family: var(--f-mono);
+    font-weight: 400;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+  }
+  .pub .brand-mark {
+    text-transform: lowercase;
+    opacity: 0.85;
+  }
+  .pub .org { font-weight: 700; }
+  .foot-right {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.6;
+  }
+
+  /* ============================================================
+     RESPONSIVE — tablet (<960px) and phone (<700px)
+     Strategy: stack single-column. Center column reads through
+     first, then rails surface as "More from Today" zone at bottom.
+     Masthead stays sticky; section-nav hidden on mobile;
+     cover image switches to 16:9.
+     ============================================================ */
+
+  .more-divider { display: none; }
+  .more-divider-title {
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--ink);
+  }
+  .more-divider-sub {
+    font-family: var(--f-mono);
+    font-weight: 600;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    padding-top: 8px;
+  }
+
+  /* Mobile orientation strip — does the desktop tagline's work for cold
+     arrivals (email/social). Hidden by default; revealed in the <700 block. */
+  .mobile-orient { display: none; }
+
+  /* Footer nav links — hidden on desktop; revealed in the <960 block. */
+  .foot-links { display: none; }
+
+  /* Top-reads expander — mobile-only, revealed in the <960 block. Collapsed
+     top reads (hero + first also card) sit above it; click reveals the rest. */
+  .top-reads-expand {
+    display: none;
+    margin: 22px auto 6px;
+    padding: 4px 12px;
+    background: var(--secondary);
+    color: var(--ink);
+    border: 1.5px solid var(--ink);
+    border-radius: var(--r-button);
+    font-family: var(--f-mono);
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.12s ease, color 0.12s ease;
+  }
+  .top-reads-expand:hover {
+    background: var(--ink);
+    color: var(--on-accent);
+  }
+
+  @media (max-width: 960px) {
+    /* Single column; reorder: center → divider → rails */
+    .slice-body { grid-template-columns: 1fr; }
+    .center        { order: 1; padding: 24px 0 32px; }
+    .more-divider  { order: 2; display: block; padding: 32px 0 4px; }
+    .rail-left     { order: 3; border-right: none; border-bottom: 1px solid var(--rule); }
+    .rail-right    { order: 4; border-left:  none; border-top: none; }
+
+    /* Rails: stop being sticky, let them flow */
+    .rail {
+      position: static;
+      max-height: none;
+      overflow-y: visible;
+    }
+
+    /* AUDIT FIX 1 — masthead scrolls away at mobile; the chip nav below is
+       the only sticky chrome (~44px vs the old 153px stack).
+       NOTE: must stay `relative`, not `static` — the lattice ::before is
+       absolutely positioned and escapes the masthead's overflow:hidden clip
+       (tiling the whole page) if the masthead stops being its containing
+       block. Hit during verification. */
+    .slice-masthead { position: relative; }
+
+    /* AUDIT FIX 2 — section nav becomes a horizontally scrollable chip row
+       (not display:none). Sticky at top; hidden scrollbar. */
+    .slice-nav {
+      display: block;
+      position: sticky;
+      top: 0;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .slice-nav::-webkit-scrollbar { display: none; }
+    .slice-nav-inner {
+      justify-content: flex-start;
+      padding: 0 16px;
+      width: max-content;
+    }
+    .nav-item {
+      font-size: 12px;
+      padding: 13px 14px;   /* ~44px tap height */
+    }
+
+    /* AUDIT FIX 3 — anchor jumps land clear of the sticky chip nav. Overrides
+       the desktop 156px stack; rails need ids so More-from-Today jumps land. */
+    .numbered-section[id], .rail-header[id] { scroll-margin-top: 56px; }
+
+    /* More from Today sub-labels are jump links */
+    .more-divider-sub a {
+      color: var(--ink-light);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Cover image: 21:9 → 16:9 (spec B) */
+    .cover-image { aspect-ratio: 16 / 9; }
+
+    /* Section L-frame thins to 2px */
+    .numbered-section {
+      border-top-width: 2px;
+      border-left-width: 2px;
+    }
+
+    /* Masthead at tablet width — actions wrap if needed */
+    .masthead-inner { grid-template-columns: auto auto; column-gap: 16px; row-gap: 12px; }
+
+    /* COMPOSITION (Sam, 2026-07-08) — mobile-only resequencing.
+       Live ids: s1 scene → s3 recs → s2 industry → s5 sound on sight →
+       s4 voice → s6 ai + editorial → s7 ai product. Section number badges
+       and end markers are renumbered to visual order by renumberSections()
+       at the bottom of the file — CSS counters follow document order, not
+       flex order, so they can't do it. */
+    .center { display: flex; flex-direction: column; }
+    .center > * { order: 10; }   /* pre-section content keeps doc order */
+    .center > #s1 { order: 20; }
+    .center > #s3 { order: 21; }  /* recs above industry */
+    .center > #s2 { order: 22; }
+    .center > #s5 { order: 23; }  /* sound on sight above voice */
+    .center > #s4 { order: 24; }
+    .center > #s6 { order: 25; }
+    .center > #sx { order: 26; }   /* Storylines — id is `sx`, outside the numeric sequence */
+    .center > #s7 { order: 27; }
+
+    /* Chip nav follows the mobile section order */
+    .slice-nav-inner a[href="#s1"] { order: 1; }
+    .slice-nav-inner a[href="#s3"] { order: 2; }
+    .slice-nav-inner a[href="#s2"] { order: 3; }
+    .slice-nav-inner a[href="#s5"] { order: 4; }
+    .slice-nav-inner a[href="#s4"] { order: 5; }
+    .slice-nav-inner a[href="#s6"] { order: 6; }
+    .slice-nav-inner a[href="#sx"] { order: 7; }
+    .slice-nav-inner a[href="#s7"] { order: 8; }
+
+    /* End markers follow the renumbered mobile order (data-mnum is set by
+       renumberSections; the desktop counter() can't track flex order). */
+    .numbered-section[data-mnum]::after { content: "/ end / " attr(data-mnum); }
+
+    /* Two top reads (hero + first also card); the rest behind the expander. */
+    .also-row .also:nth-of-type(n+2) { display: none; }
+    .center.top-reads-expanded .also-row .also { display: block; }
+    /* Tucked left under the last card, not centered (Sam, 2026-07-08). */
+    .top-reads-expand { display: block; margin: 10px 0 6px; }
+
+    /* AUDIT FIX 6 — footer stops being a dead end. */
+    .foot-links {
+      display: flex;
+      gap: 18px;
+      font-family: var(--f-mono);
+      font-size: 11px;
+      letter-spacing: 0.04em;
+    }
+    .foot-links a { color: var(--on-accent); text-decoration: underline; text-underline-offset: 3px; }
+
+    /* AUDIT FIX 13 — tap targets ≥44px at touch widths. Inline "read" links
+       and small chips get vertical padding; compensating negative margin
+       keeps the visual rhythm. No visual redesign. */
+    .story-cta, .also-read, .hero-read,
+    .recx-source-link, .recx-watch {
+      display: inline-block;
+      padding-top: 13px; padding-bottom: 13px;
+      margin-top: -13px; margin-bottom: -13px;
+    }
+    .rail-headline {
+      padding-top: 12px; padding-bottom: 12px;
+      margin-top: -8px;   /* net +4 over the base; keeps the source line snug */
+    }
+    .btn-mini { padding-top: 11px; padding-bottom: 11px; }
+    .section-expand, .top-reads-expand, .recx-toggle {
+      padding-top: 13px; padding-bottom: 13px;
+    }
+    .rail-see-more { padding-top: 15px; padding-bottom: 15px; }
+    .recx-arrow { width: 34px; height: 34px; flex-basis: 34px; }
+    .recx-dot { width: 12px; height: 12px; }
+  }
+
+  @media (max-width: 700px) {
+    /* AUDIT FIX 1 — phone masthead: single compact row (~52px), wordmark
+       left, ABOUT absolutely positioned right and vertically centered on the
+       wordmark. Dots go horizontal + shrink. Ghost buttons hidden. */
+    .tagline { display: none; }
+    .masthead-inner {
+      grid-template-columns: auto auto;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      column-gap: 12px;
+      row-gap: 0;
+    }
+    .brand { gap: 10px; }
+    .ss-dots { flex-direction: row; gap: 4px; }
+    .ss-dots i { width: 7px; height: 7px; }
+    .ss-wordmark { font-size: 28px; }
+    .masthead-actions {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      gap: 6px;
+    }
+    .btn-ghost { display: none; }
+    .nav-about { padding: 5px 12px; font-size: 9px; }
+
+    /* AUDIT FIX 4 — orientation line for cold arrivals (email/social) */
+    .mobile-orient {
+      display: block;
+      font-family: var(--f-mono);
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-light);
+      background: var(--surface-warm);
+      border-bottom: 1px solid var(--rule);
+      padding: 8px 16px;
+    }
+
+    /* AUDIT FIX 5 — Top Reads bar: title holds one line; category dropped */
+    .section-bar { grid-template-columns: auto 1fr; }
+    .section-bar-sub { display: none; }
+
+    /* Hero + content compressions */
+    .hero-title { font-size: clamp(26px, 7vw, 34px); }
+    /* Hero CTA on its own line, left-aligned — the desktop right-push strands
+       it mid-left otherwise (matches the story-card READ → CTAs). */
+    .hero-meta { row-gap: 10px; }
+    .hero-read { flex-basis: 100%; margin-left: 0; }
+    .also-row { grid-template-columns: 1fr; }
+    .rec-feature { grid-template-columns: 1fr; }
+  }
+
+  /* ============================================================
+     MUSIC RECS — carousel of additional recommendations (V3)
+     The feature renders as before; render_music_rec_cards_v3 appends a
+     show-fewer/more toggle + a horizontal, scroll-snap carousel of up to
+     4 lean cards (mono artist, ink sticker genre, source link, watch-on-
+     YouTube link out). Scoped under .recx- so it never touches the
+     legacy .rec- styles.
+     ============================================================ */
+  .recx-toggle {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    width: 100%; margin: 24px 0 4px; padding: 9px 14px;
+    background: transparent; color: var(--ink-mid);
+    border: 1.5px dashed var(--ink-faint); border-radius: var(--r-button);
+    font-family: var(--f-mono); font-weight: 700; font-size: 11px; letter-spacing: 0.05em;
+    text-transform: lowercase; cursor: pointer; transition: border-color .12s ease, color .12s ease;
+  }
+  .recx-toggle:hover { border-color: var(--ink); color: var(--ink); }
+  .recx-count {
+    background: var(--secondary); color: var(--ink); border: 1.5px solid var(--ink);
+    border-radius: var(--r-chip); padding: 1px 7px; font-size: 10px; line-height: 1.5;
+  }
+
+  .recx-more { margin-top: 14px; }
+  .numbered-section.recs-collapsed .recx-more { display: none; }
+
+  .recx-carousel {
+    display: flex; gap: 16px; overflow-x: auto;
+    scroll-snap-type: x mandatory; scroll-behavior: smooth;
+    padding: 4px 2px 14px; scrollbar-width: thin;
+  }
+  .recx-card {
+    scroll-snap-align: start; flex: 0 0 264px; max-width: 264px;
+    display: flex; flex-direction: column;
+    background: var(--surface);
+    border: 2px solid var(--ink); border-radius: var(--r-card);
+    padding: 16px 18px;
+  }
+  .recx-card--blue { border-color: var(--accent); }
+  .recx-card--red  { border-color: var(--secondary); }
+
+  .recx-num { font-family: var(--f-mono); font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 8px; }
+  .recx-artist { font-family: var(--f-mono); font-weight: 700; font-size: 17px; line-height: 1.2; letter-spacing: -0.01em; color: var(--ink); margin: 0 0 3px; }
+  .recx-track { font-family: var(--f-mono); font-weight: 400; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-mid); margin: 0 0 12px; }
+  .recx-genre {
+    display: inline-flex; align-items: center; gap: 5px; align-self: flex-start;
+    font-family: var(--f-mono); font-weight: 500; font-size: 11px; letter-spacing: 0.02em;
+    background: var(--ink); color: var(--on-accent);
+    border-radius: var(--r-chip); padding: 4px 10px; margin-bottom: 12px;
+  }
+  .recx-note { color: var(--hi-vis-yellow); font-size: 12px; }
+  .recx-blurb { font-family: var(--f-sans); font-weight: 400; font-size: 12.5px; line-height: 1.55; color: var(--ink-mid); margin: 0 0 14px; }
+  .recx-blurb em { font-style: italic; color: var(--ink-light); }
+
+  .recx-card-foot { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--rule); }
+  .recx-source-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .recx-source { font-family: var(--f-mono); font-weight: 700; font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-light); }
+  .recx-source-link { font-family: var(--f-mono); font-weight: 500; font-size: 10px; color: var(--accent); }
+  .recx-source-link:hover { color: var(--ink); }
+  .recx-foot-actions { display: flex; align-items: center; gap: 8px; }
+  .recx-watch { display: inline-flex; align-items: center; gap: 6px; font-family: var(--f-mono); font-weight: 700; font-size: 10px; letter-spacing: 0.02em; color: var(--ember); }
+  .recx-watch:hover { color: var(--ink); }
+  .recx-yt { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 14px; background: #FF0000; color: #fff; border-radius: 3px; font-size: 8px; line-height: 1; }
+
+  .recx-carousel-foot { display: flex; align-items: center; gap: 10px; margin-top: 4px; padding: 0 2px; }
+  .recx-arrow {
+    width: 26px; height: 26px; flex: 0 0 26px; display: inline-flex; align-items: center; justify-content: center;
+    background: var(--surface); color: var(--ink); border: 1.5px solid var(--ink); border-radius: var(--r-button);
+    font-family: var(--f-mono); font-size: 13px; line-height: 1; cursor: pointer; transition: background .12s ease, color .12s ease;
+  }
+  .recx-arrow:hover { background: var(--ink); color: var(--on-accent); }
+  .recx-dots { display: flex; gap: 6px; align-items: center; }
+  .recx-dot { width: 8px; height: 8px; padding: 0; border: none; border-radius: 50%; background: var(--ink-faint); cursor: pointer; }
+  .recx-dot.on { background: var(--ink); }
+  .recx-hint { margin-left: auto; font-family: var(--f-mono); font-size: 10px; letter-spacing: 0.04em; text-transform: lowercase; color: var(--ink-light); }
+
+  @media (max-width: 700px) {
+    .recx-card { flex-basis: 82%; max-width: 82%; }
+    .recx-hint { display: none; }
+  }
+
+  /* ============================================================
+     STORYLINES MODULE — carousel treatment (UI lane, 2026-08-27)
+     Recs/SoS grammar: feature card + see-more toggle + recx
+     carousel. Cards gain a cropped cover (new .recx-card-img).
+     The three rules are the mock's, byte-identical — including
+     .sx-open:hover using --secondary (the spec's prose says
+     "accent->ember"; the mock is what Sam blessed and --secondary
+     is what this template already uses, 14 times against 3).
+     Ported 2026-08-30; the mock's note about placeholder summaries
+     no longer applies — real card copy landed in Data/collections.csv.
+     ============================================================ */
+  .recx-card-img {
+    width: calc(100% + 32px); margin: -16px -16px 12px;
+    aspect-ratio: 16 / 9; object-fit: cover; display: block;
+    border-bottom: 1.5px solid var(--ink);
+  }
+  .sx-open {
+    font-family: var(--f-mono); font-weight: 700; font-size: 11px;
+    letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent);
+  }
+  .sx-open:hover { color: var(--secondary); }
+  .sx-count {
+    font-family: var(--f-mono); font-weight: 700; font-size: 10px;
+    letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-light);
+    margin: 0 0 10px;
+  }
+</style>
+<style>
+  /* RAIL EXPLAINERS — treatment v1.1 (engine-owned copy of the mock's marked block).
+     Glyph after the surface title; anchored card on hover/pin; re-anchors to the header at <=700px. */
+  .xp { position: relative; display: inline-flex; align-items: center; margin-left: 10px; }
+  .xp-btn {
+    width: 22px; height: 22px; padding: 0; margin: 0;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-family: var(--f-mono); font-weight: 700; font-size: 13px; line-height: 1;
+    color: var(--ink); background: transparent;
+    border: 1.5px solid var(--ink); border-radius: var(--r-chip);
+    cursor: help; position: relative;
+  }
+  .xp-btn::after { content: ""; position: absolute; inset: -11px; }  /* 44px tap target */
+  .xp-btn:hover, .xp[data-open] .xp-btn {
+    background: var(--ink); color: var(--on-accent, #f6f2e6);
+  }
+  .xp-card {
+    position: absolute; top: calc(100% + 10px); left: -8px; z-index: 60;
+    width: 240px; max-width: 76vw;
+    background: var(--surface); border: 1.5px solid var(--ink);
+    border-radius: var(--r-card);
+    box-shadow: 4px 4px 0 var(--xp-accent, var(--accent));
+    padding: 10px 12px;
+    font-family: var(--f-sans); font-weight: 400; font-size: 12.5px;
+    line-height: 1.5; letter-spacing: 0; text-transform: none; color: var(--ink-mid);
+    display: none; text-align: left; white-space: normal;
+  }
+  .xp:hover .xp-card, .xp[data-open] .xp-card { display: block; }
+  .xp--right .xp-card { left: auto; right: -8px; }
+  .xp--ember { --xp-accent: var(--secondary); }
+  /* Rails are overflow boxes at desktop — card must fit the column */
+  .rail .xp-card { width: 186px; left: -30px; }
+  .rail .xp--right .xp-card { left: auto; right: -30px; }
+  /* Rail tooltip escape (2026-07-28): a .rail is `overflow-y: auto` (a scroll
+     box for tall rails), and a scroll box clips overflow on BOTH axes — so an
+     open explainer card, which extends past the rail's edge into the centre
+     column, was CLIPPED at that edge (headless-verified). It was never a
+     stacking problem: a positioned sticky .rail already paints above the static
+     .center, so z-index alone did nothing. While a card is open or hovered, drop
+     the rail's clip so the card can spill out; keep a defensive z-index for any
+     positioned centre content. One rule covers all four rail positions (industry
+     news + archives left, music news + wisdom right); verified on both rails. */
+  .rail:has(.xp:hover), .rail:has(.xp[data-open]) { overflow: visible; z-index: 60; }
+  @media (hover: none) { .xp:hover .xp-card { display: none; } .xp[data-open] .xp-card { display: block; } }
+  /* Phone: the glyph-anchored card overflows the viewport on long titles; re-anchor to the header
+     as a full-header-width panel under the header line. */
+  @media (max-width: 700px) {
+    .section-header, .rail-header, .section-bar { position: relative; }
+    .xp { position: static; }
+    .xp-card, .rail .xp-card {
+      left: 0; right: auto; top: calc(100% + 6px);
+      width: calc(100% - 5px); max-width: none;
+    }
+  }
+</style>
+<style>
+  /* RAIL INTRO — treatment v1 (option C, header band). Custom-rail sections only. */
+  .numbered-section--rail .section-header { row-gap: 10px; padding-bottom: 16px; }
+  .ri { grid-column: 2 / -1; }
+  .ri-text {
+    font-family: var(--f-sans); font-weight: 400; font-size: 15px; line-height: 1.6;
+    color: var(--ink); margin: 0; max-width: 64ch; text-wrap: pretty;
+  }
+  .ri-count {
+    justify-self: end; white-space: nowrap;
+    font-family: var(--f-mono); font-weight: 700; font-size: 10px;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-mid);
+  }
+  @media (max-width: 700px) {
+    .numbered-section--rail .ri-count { grid-column: 2; grid-row: 2; justify-self: start; margin-top: -6px; } /* offsets the 10px row-gap */
+    .ri { grid-column: 1 / -1; grid-row: 3; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     MASTHEAD
+     ============================================================ -->
+<header class="slice-masthead" id="top">
+  <div class="masthead-inner">
+    <a class="brand" href="/" aria-label="Sound Signal home">
+      <span class="ss-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="ss-wordmark">Sound Signal<span class="ss-period">.</span></span>
+      <span class="tagline">Curating the feed every Monday, Wednesday and Friday</span>
+    </a>
+    <div></div>
+    <div class="masthead-actions">
+      <a class="nav-about" href="about.html">ABOUT</a>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile-only orientation strip (audit fix 4) — hidden ≥700px -->
+<div class="mobile-orient">Curating the feed · Mon / Wed / Fri · Dec 9, 2026</div>
+
+<!-- ============================================================
+     SECTION NAV
+     ============================================================ -->
+<nav class="slice-nav" aria-label="Section jump">
+  <div class="slice-nav-inner">
+    <a class="nav-item active" href="#s1">scene</a>
+    <a class="nav-item" href="#s2">industry</a>
+    <a class="nav-item" href="#s3">recs</a>
+    <a class="nav-item" href="#s4">voice</a>
+    <a class="nav-item" href="#s5">video</a>
+    <a class="nav-item" href="#s6">christmas canon</a>
+    <a class="nav-item" href="#sx">storylines</a>
+    <a class="nav-item" href="#s7">ai accepts</a>
+  </div>
+</nav>
+
+<!-- ============================================================
+     SLICE BODY (1100px · 220 / 1fr / 240)
+     ============================================================ -->
+<div class="slice-body">
+
+  <!-- ===== LEFT RAIL =================================== -->
+  <aside class="rail rail-left">
+    <div class="rail-header" id="m-industry">
+      <img class="rail-icon" src="assets/icons/industry-b-globe-filled-dot.png" alt="" aria-hidden="true" />
+      <div class="rail-title">industry news<span class="xp"><button class="xp-btn" type="button" aria-expanded="false" aria-label="What is this section?">?</button><span class="xp-card" role="note">Short headlines covering the business side of music, including deals, lawsuits, platform moves, and policy.</span></span></div>
+    </div>
+    <div class="rail-item">
+      <a class="rail-headline" href="https://www.digitalmusicnews.com/2026/12/08/sony-umg-vevo-sale-transition/">VEVO Shutting Down, Operations Transition to Sony/UMG</a>
+      <div class="rail-source">Digital Music News</div>
+      <span class="tag">Deals &amp; business moves</span>
+    </div>
+    <div class="rail-item">
+      <a class="rail-headline" href="https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html">NewJeans returns as duo after label feud</a>
+      <div class="rail-source">The New York Times</div>
+      <span class="tag">Labor &amp; executive moves</span>
+    </div>
+    <div class="rail-item">
+      <a class="rail-headline" href="https://www.pastemagazine.com/music/pioneer-works/artists-pen-open-letter-to-pioneer-works-after-venue-hosts-palantir-party">Artists protest Pioneer Works Palantir party</a>
+      <div class="rail-source">Paste Magazine</div>
+      <span class="tag">Deals &amp; business moves</span>
+    </div>
+    <div class="rail-item">
+      <a class="rail-headline" href="https://www.hypebot.com/leaked-label-report-exposes-unlabeled-ai-music-on-streamers/">Unlabeled AI music floods major streamers</a>
+      <div class="rail-source">Hypebot</div>
+      <span class="tag">Rights &amp; legal</span>
+    </div>
+    <div class="rail-item">
+      <a class="rail-headline" href="https://musically.com/2026/12/08/global-independent-music-publishing-revenue-neared-e3bn-in-2025/">Independent music publishing revenue neared €3B</a>
+      <div class="rail-source">Music Ally</div>
+      <span class="tag">Chart data (anomalous only)</span>
+    </div>
+    <div class="rail-item rail-item--extra">
+      <a class="rail-headline" href="https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/">Ivors confirms AI music ineligible for awards</a>
+      <div class="rail-source">Billboard</div>
+      <span class="tag">Rights &amp; legal</span>
+    </div>
+    <div class="rail-item rail-item--extra">
+      <a class="rail-headline" href="https://completemusicupdate.com/suno-boss-agrees-with-the-spirit-of-demonetising-ai-generated-music-but-wants-to-decide-what-is-labelled-as-ai/">Suno backs YouTube AI demonetization move</a>
+      <div class="rail-source">Complete Music Update</div>
+      <span class="tag">Platform &amp; product moves</span>
+    </div>
+    <div class="rail-item rail-item--extra">
+      <a class="rail-headline" href="https://www.digitalmusicnews.com/2026/12/07/drake-fortnite-concert-viewership-2026/">Drake Performs Exclusive Fortnite Concert Event</a>
+      <div class="rail-source">Digital Music News</div>
+      <span class="tag">Streaming &amp; platform business</span>
+    </div>
+    <div class="rail-item rail-item--extra">
+      <a class="rail-headline" href="https://musically.com/2026/12/08/elton-john-set-for-spotify-billions-club-live-london-concert/">Elton John performs Spotify Billions Club</a>
+      <div class="rail-source">Music Ally</div>
+      <span class="tag">Streaming &amp; platform business</span>
+    </div>
+    <div class="rail-item rail-item--extra">
+      <a class="rail-headline" href="https://www.musicbusinessworldwide.com/mariah-carey-and-co-defendants-awarded-596000-in-legal-fees-after-defeating-20m-all-i-want-for-christmas-is-you-lawsuit/">Mariah Carey wins $596K in legal fees</a>
+      <div class="rail-source">Music Business Worldwide</div>
+      <span class="tag">Rights &amp; legal</span>
+    </div>
+    <button class="rail-see-more" type="button">See more ↓</button>
+    <div class="rail-header rail-header--secondary" id="m-archives">
+      <img class="rail-icon" src="assets/icons/archives-d-folder-stack.png" alt="" aria-hidden="true" />
+      <div class="rail-title">from the archives<span class="xp xp--ember"><button class="xp-btn" type="button" aria-expanded="false" aria-label="What is this section?">?</button><span class="xp-card" role="note">An older piece selected for its relevance to today&#x27;s coverage. Essays and reporting that shaped how current stories are understood.</span></span></div>
+    </div>
+    <div class="rail-item">
+      <a class="rail-headline serif" href="https://defector.com/partying-with-the-u-s-army-at-south-by-southwest">Partying With the U.S. Army at South by Southwest</a>
+      <div class="rail-source">Dan Gentile · Defector · 2024</div>
+      <p class="rail-blurb">Gentile embeds inside the Army's SXSW recruitment lounge and traces the sponsorship dollars to show how defense and military-tech money had been quietly threaded through the festival for years. The piece lands because it names the specific pipeline: how a music institution normalizes military funding until artists pull out and force the ledger into the open. A reminder that the question of who pays for culture is rarely asked until someone refuses to play.</p>
+    </div>
+    </aside>
+
+  <!-- ===== CENTER ====================================== -->
+  <main class="center">
+
+    <!-- Section bar -->
+    <div class="section-bar">
+      <div class="section-bar-title">Today's Top Reads<span class="xp"><button class="xp-btn" type="button" aria-expanded="false" aria-label="What is this section?">?</button><span class="xp-card" role="note">The day&#x27;s three most essential reads, selected from the full sweep of music, culture, and industry coverage.</span></span></div>
+      <div class="section-bar-sub">Essays · Analysis · Features</div>
+    </div>
+
+    <div class="cover-slot">
+      <a class="cover-link" href="https://luminatedata.com/blog/did-grand-theft-auto-vi-just-mirror-the-modern-music-industry/"><img class="cover-image" src="assets/web/cover-image-grand-d933be0a.jpg" alt="On the cover" /></a>
+      <div class="cover-caption">
+        <span class="cover-kicker-label">On the Cover</span>
+        <span class="cover-feature">Featured on &quot;Did ‘Grand Theft Auto VI’ Just Mirror the Modern Music Industry?&quot;</span>
+      </div>
+    </div>
+
+    <article class="hero">
+      <h1 class="hero-title"><a href="https://www.billboard.com/pro/youtube-demonetizes-ai-music-track-ai-deepfakes/">YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices</a></h1>
+      <p class="hero-dek">YouTube is the latest platform to move against AI slop, and Billboard gets the specifics from recorded-music exec Waleed Diab: fully AI tracks pulled from subscription payouts, a classifier that scans uploads for cloned singing voices, and recommendations tuned toward human-made music. But read the fine print. AI songs still earn ad revenue, and they're still eligible for editorial playlists.</p>
+      <div class="hero-meta">
+        <span class="hero-kicker">Music &amp; Scene</span>
+        <a class="hero-read" href="https://www.billboard.com/pro/youtube-demonetizes-ai-music-track-ai-deepfakes/">Read on Billboard →</a>
+      </div>
+    </article>
+
+    <div class="also-row">
+      <article class="also">
+        <div class="also-meta">Luminate · Music Industry Analysis</div>
+        <h3 class="also-title"><a href="https://luminatedata.com/blog/did-grand-theft-auto-vi-just-mirror-the-modern-music-industry/">Did ‘Grand Theft Auto VI’ Just Mirror the Modern Music Industry?</a></h3>
+        <p class="also-dek">Luminate's data team digs into the GTA VI soundtrack's chart run and finds the whole modern music industry hiding inside a video game launch. The numbers tell the story: 57,000 vinyl and 25,000 CDs drove nearly half of first-week consumption, Carly Rae Jepsen's &quot;Run Away With Me&quot; surged 1,438% off a radio placement, and 88% of the licensed tracks were Catalog. Superfandom, physical product, sync discovery, catalog dominance. Rockstar ran the album playbook better than most labels.</p>
+        <a class="also-read" href="https://luminatedata.com/blog/did-grand-theft-auto-vi-just-mirror-the-modern-music-industry/">Read →</a>
+      </article>
+      <article class="also">
+        <div class="also-meta">NPR Music · Music &amp; Scene</div>
+        <h3 class="also-title"><a href="https://www.npr.org/2026/12/07/nx-s1-6053028/independent-artists-hope-lawsuit-stops-their-music-from-being-used-for-ai-training">After fighting for independent music careers, they face another obstacle: AI copycats</a></h3>
+        <p class="also-dek">NPR Music profiles the independent artists who've filed class action suits against Suno and Udio while the majors fight their own battles. The lead plaintiff is Tony Justice, a Knoxville trucker-turned-country-artist who spent two decades building a niche audience at truck stops, only to watch a 99-song AI playlist bury his tracks in a &quot;trucker songs&quot; search. He got his permission from nobody and a check from nobody.</p>
+        <a class="also-read" href="https://www.npr.org/2026/12/07/nx-s1-6053028/independent-artists-hope-lawsuit-stops-their-music-from-being-used-for-ai-training">Read →</a>
+      </article>
+    </div>
+
+    <!-- Mobile-only top-reads expander (revealed <960px) -->
+    <button class="top-reads-expand" type="button">more top reads ↓</button>
+
+        <section class="numbered-section" id="s1">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <span class="section-title">Music &amp; Scene</span><span class="xp xp--ember"><button class="xp-btn" type="button" aria-expanded="false" aria-label="What is this section?">?</button><span class="xp-card" role="note">Writing about music and the culture around it. Criticism, profiles, interviews, and scene reporting, selected for insight rather than news value.</span></span>
+      </div>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">First Floor</span>
+        </div>
+        <h3 class="story-title"><a href="https://firstfloor.substack.com/p/pioneer-works-is-probably-waiting">Pioneer Works Is Probably Waiting for You to Get Bored</a></h3>
+        <p class="story-dek">A detailed account of the controversy surrounding Brooklyn's Pioneer Works cultural center after it hosted a holiday party for Palantir, a technology firm involved in AI-powered surveillance and military operations. The piece documents the fallout including artist withdrawals, canceled events, and an open letter with demands for leadership accountability and policy changes.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://firstfloor.substack.com/p/pioneer-works-is-probably-waiting">Read on First Floor →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">The New Yorker</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.newyorker.com/culture/postscript/la-monte-youngs-musical-vision-wont-die-with-him">La Monte Young’s Musical Vision Won’t Die with Him</a></h3>
+        <p class="story-dek">The New Yorker's postscript for La Monte Young, dead at 91, argues his influence dwarfed his audience precisely because he refused any release he couldn't fully control: Reich and Glass found the disco, while Young's approved recordings stayed out of print for decades. But drone's revival (Sunn O))), Kali Malone, Ellen Arkbro) suggests the work outlasts the man.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.newyorker.com/culture/postscript/la-monte-youngs-musical-vision-wont-die-with-him">Read on The New Yorker →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Track Ten</span>
+        </div>
+        <h3 class="story-title"><a href="https://trackten.substack.com/p/ariana-grande-cant-stop-explaining">Ariana Grande can't stop explaining herself</a></h3>
+        <p class="story-dek">An opinion piece examining Ariana Grande's tendency to over-explain herself in the press, contrasting her approach with other major pop stars like Lady Gaga, Rihanna, and Taylor Swift who let their work speak for itself. The author argues that Grande's prerogative to step back from music is valid and that she shouldn't feel obligated to justify her career decisions.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://trackten.substack.com/p/ariana-grande-cant-stop-explaining">Read on Track Ten →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Can't Get Much Higher</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.cantgetmuchhigher.com/p/the-most-requested-piano-songs-at">The Most Requested Piano Songs at Private Events</a></h3>
+        <p class="story-dek">An analysis of the most requested songs at private piano events, revealing surprising trends including the dominance of 1970s and 1990s songs, the underrepresentation of recent decades, and unexpected genres like rap appearing in the top 100.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.cantgetmuchhigher.com/p/the-most-requested-piano-songs-at">Read on Can't Get Much Higher →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Cuba on Record</span>
+        </div>
+        <h3 class="story-title"><a href="https://cubaonrecord.substack.com/cp/228283782">Celia Cruz: Superstar</a></h3>
+        <p class="story-dek">A piece about Celia Cruz's status as a superstar, though the full content is not visible in the email body provided.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://cubaonrecord.substack.com/cp/228283782">Read on Cuba on Record →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">The New York Times</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.nytimes.com/2026/12/07/arts/music/gram-parsons-lost-album-daughter-polly.html">After Five Decades, Gram Parsons’s Lost Tapes Found Their Way Home</a></h3>
+        <p class="story-dek">The Holy Grail of Cosmic American Music turned up in the Rolling Stones' Universal vault: a 1970 country-covers album Gram Parsons cut with Terry Melcher, rumored burned for 50 years, found by archivist Michael Howe following a hunch. The New York Times reports the reels feature harmonies with Claudia Lennear that prefigure the Emmylou Harris partnership, framed through daughter Polly's first interview about the find.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.nytimes.com/2026/12/07/arts/music/gram-parsons-lost-album-daughter-polly.html">Read on The New York Times →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">The Quietus</span>
+        </div>
+        <h3 class="story-title"><a href="https://thequietus.com/quietus-reviews/album-of-the-week/slayyyter-worst-man-in-america-review/">Fixer Uppers Music: Worst Man in America by Slayyyter</a></h3>
+        <p class="story-dek">The Quietus makes Worst Man in America its album of the week, Slayyyter's revenge record recast from the planned deluxe of Worst Girl in America after she caught her ex cheating. The verdict: the album works best when Catherine Garner veers off the electroclash maximalism into new-wave pop ('Hey Boyyy'), her trashy hedonism a welcome antidote to the reigning clean-girl aesthetic.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://thequietus.com/quietus-reviews/album-of-the-week/slayyyter-worst-man-in-america-review/">Read on The Quietus →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Futureproofing</span>
+        </div>
+        <h3 class="story-title"><a href="https://andrewryce.substack.com/p/futureproofing-47-what-was-burial">What Was Burial Made For?</a></h3>
+        <p class="story-dek">A soaked, failed attempt to recreate the nighttime Burial walk kicks off Futureproofing's verdict on the new single: 'Shy Occult' plays like a warm-up, but 'Laters' earns its place in the post-'Dreamfear' Burialverse. The drums flit between cadences; the gasping, horny vocals censor one line with a cartoonish beep, skewering Burial's own Hallmark sentimentality.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://andrewryce.substack.com/p/futureproofing-47-what-was-burial">Read on Futureproofing →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Brad Mehldau Substack</span>
+        </div>
+        <h3 class="story-title"><a href="https://bradmehldau.substack.com/p/muse">Muse</a></h3>
+        <p class="story-dek">Brad Mehldau writes a reflective, intimate piece addressing his muse—exploring the nature of their relationship, the mutual teaching that occurs between them, and how this connection challenges his ego and assumptions about mentorship and creativity.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://bradmehldau.substack.com/p/muse">Read on Brad Mehldau Substack →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Sex Magazine</span>
+        </div>
+        <h3 class="story-title"><a href="https://sexmag.substack.com/p/sex-ed-8-saving-sharon-tate">Sex Ed #8: Saving Sharon Tate</a></h3>
+        <p class="story-dek">An essay examining Tarantino's Once Upon a Time in Hollywood and The Idol through the lens of the Manson Murders and Sharon Tate's death. The piece explores parallels between Charles Manson's attempt to become a pop star and contemporary cultural narratives, drawing connections between the Beach Boys, Dennis Wilson, and the Family.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://sexmag.substack.com/p/sex-ed-8-saving-sharon-tate">Read on Sex Magazine →</a>
+        </div>
+      </article>
+      <button class="section-expand" type="button">see more ↓</button>
+    </section>
+
+    <section class="numbered-section numbered-section--cool" id="s2">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <span class="section-title">Music Industry Analysis</span><span class="xp"><button class="xp-btn" type="button" aria-expanded="false" aria-label="What is this section?">?</button><span class="xp-card" role="note">Analysis of the music business. Deals, streaming economics, rights, and the power dynamics that shape what gets made and who gets paid.</span></span>
+      </div>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Next in Culture</span>
+        </div>
+        <h3 class="story-title"><a href="https://nextinculture.substack.com/p/how-suno-unlocked-growth-by-reframing">How Suno unlocked growth by reframing music as meme</a></h3>
+        <p class="story-dek">Next in Culture makes the case that Suno's real market isn't musicians at all: it's the WhatsApp-screenshot-to-novelty-jingle pipeline, a scaled meme strategy that makes the platform look too trivial to threaten anyone. The less it looks like a music tool, the less the industry can touch it. Library music has always sat behind content; Suno just made it available to everyone with a caption.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://nextinculture.substack.com/p/how-suno-unlocked-growth-by-reframing">Read on Next in Culture →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Billboard</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.billboard.com/pro/lil-durk-music-royalties-bail-bond-explained/">Lil Durk Wants to Put His Music Royalties Up for a Bail Bond. How Would That Work?</a></h3>
+        <p class="story-dek">A federal judge will only release Lil Durk, awaiting a racketeering trial after a 2024 arrest boarding a flight to Dubai, if his entire musical future becomes collateral: court liens on every asset plus under-oath guarantees from Sony, Warner Chappell and GMR that his recording and publishing royalties forfeit if he flees.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.billboard.com/pro/lil-durk-music-royalties-bail-bond-explained/">Read on Billboard →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Stat Significant</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.statsignificant.com/p/6-culture-trends-spotify-wrapped">Trend 1: The Spotify Wrapped Industrial Complex</a></h3>
+        <p class="story-dek">Spotify Wrapped isn't a gift to listeners, it's a churn-reduction engine that every tech platform has since cloned. Stat Significant breaks down the mechanism: time spent in an app correlates with lower cancellation rates, and Wrapped usage keeps climbing year over year. The colorful graphics detailing your 11.5 months of listening quietly net Spotify millions in retained subscriptions.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.statsignificant.com/p/6-culture-trends-spotify-wrapped">Read on Stat Significant →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Billboard</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/">DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’</a></h3>
+        <p class="story-dek">DistroKid's motion to dismiss UMG's September suit, obtained by Billboard, reframes the AI-slop fight as plain market protectionism: a major irritated that the DIY distributor now moves 30-40% of all new music without taking a label's royalty cut. Its sharpest counter invokes 'unclean hands,' noting UMG affiliates CD Baby, FUGA, and Soundrop run the same automated distribution pipes.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/">Read on Billboard →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Billboard</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.billboard.com/pro/will-page-study-values-global-music-copyright-51-billion/">New Study Values Global Music Copyrights at $51.1 Billion — But Fears ‘Bubble Trouble’ for Music Catalogs</a></h3>
+        <p class="story-dek">Will Page's annual copyright valuation puts global music at $51.1 billion, nearly double a decade ago, but Billboard flags the warning buried in the numbers: with WACC climbing to 8.4% and growth slowing to 5.9%, the catalog gold rush that let Hipgnosis and Blackstone overpay is ending. Page also reframes the nostalgia panic, noting 52% of streams come from 2020s releases.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.billboard.com/pro/will-page-study-values-global-music-copyright-51-billion/">Read on Billboard →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Hypebot</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.hypebot.com/what-happens-when-the-artist-is-the-least-financially-educated-person-in-the-room/">What Happens When the Artist Is the Least Financially Educated Person in the Room?</a></h3>
+        <p class="story-dek">Booking his own Elton John tribute show, a GigLogic co-founder watched agents and bookers pocket the lion's share with little transparency about what buyers actually paid. The Hypebot piece argues the real gap isn't talent but preparation: we teach musicians to master an instrument, then leave them the least financially literate party in every negotiation. Business fluency doesn't dilute the art.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.hypebot.com/what-happens-when-the-artist-is-the-least-financially-educated-person-in-the-room/">Read on Hypebot →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Billboard</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.billboard.com/pro/songwriters-streaming-earnings-on-the-line-phono-v-op-ed/">Songwriters’ Future Compensation Is on the Line. They Can’t Afford to Sit This One Out (Guest Column)</a></h3>
+        <p class="story-dek">A Billboard guest column from a SONA co-founder lays out the stakes of the CRB's Phonorecords V proceeding, which sets mechanical rates for 2028-2032. The gap is stark: advocacy groups want 20% of revenue, while Amazon proposes cutting the headline rate to 13.4%. The through-line is Spotify's audiobook bundling, which could owe publishers $620 million if its MLC fight fails.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.billboard.com/pro/songwriters-streaming-earnings-on-the-line-phono-v-op-ed/">Read on Billboard →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Embedded</span>
+        </div>
+        <h3 class="story-title"><a href="https://embedded.substack.com/p/did-spotify-just-pull-one-over-on">Did Spotify just pull one over on us?</a></h3>
+        <p class="story-dek">When your Wrapped top five feels wrong, Embedded argues it might be. Not because Spotify lies, but because it spends the year seeding favored artists across playlists like &quot;Mood Booster&quot; and &quot;Chill Hits,&quot; then cuts off data collection around November 15. The real tell: no genre or album data. Spotify isn't a music platform anymore, it's an attention platform.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://embedded.substack.com/p/did-spotify-just-pull-one-over-on">Read on Embedded →</a>
+        </div>
+      </article>
+      <button class="section-expand" type="button">see more ↓</button>
+    </section>
+
+    <section class="numbered-section recs-collapsed" id="s3">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <span class="section-title">Music Recommendations</span><span class="xp xp--ember"><button class="xp-btn" type="button" aria-expanded="false" aria-label="What is this section?">?</button><span class="xp-card" role="note">New and recent music worth hearing. A featured pick plus additional recommendations, each with brief context and a link to listen.</span></span>
+      </div>
+      <div class="rec-feature">
+        <div class="rec-feature-video">
+          <iframe src="https://www.youtube.com/embed/kWYfRRnhilQ" allowfullscreen frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" style="width:100%;height:100%;border:0;"></iframe>
+        </div>
+        <div class="rec-meta">
+          <h3 class="rec-title">Skee Mask — "ISS series"</h3>
+          <div class="rec-via"><a href="https://futurismrestated.substack.com/p/fr-206-charred-circuits">via Futurism Restated</a></div>
+          <p class="rec-blurb">Futurism Restated flags three immersive tracks of dub techno from Skee Mask's ISS series, part of today's roundup leaning heavily into dance music.</p>
+        </div>
+      </div>
+      <button class="recx-toggle" type="button" aria-expanded="false"><span class="recx-toggle-label">see more recommendations</span><span class="recx-count">09</span></button>
+      <div class="recx-more">
+        <div class="recx-carousel">
+          <article class="recx-card recx-card--blue"><div class="recx-num">REC 01</div><h4 class="recx-artist">Liz Harris</h4><div class="recx-track">Music for Two Films About Water</div><span class="recx-genre"><span class="recx-note">&#9834;</span> ambient</span><p class="recx-blurb">Two roughly twenty-minute scores from the Grouper musician working under her own name: pure ambient with no vocals, built around field recordings made by filmmaker Tanja Engelberts on the first score and a second track scoring a film by Takashi Makino.</p><div class="recx-card-foot"><div class="recx-source-row"><span class="recx-source">Flow State</span><a class="recx-source-link" href="https://www.flowstate.fm/p/liz-harris">view source &rarr;</a></div><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=3tABj5HJZkg"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--red"><div class="recx-num">REC 02</div><h4 class="recx-artist">Greg Foat &amp; Gigi Masin</h4><div class="recx-track">Dolphin</div><span class="recx-genre"><span class="recx-note">&#9834;</span> ambient jazz</span><p class="recx-blurb">Flow State revisits Foat's 2023 collaboration with Italian composer Gigi Masin, 49 wordless minutes that pair the pianist's cinematic instincts with Masin's drifting ambient sensibility.</p><div class="recx-card-foot"><div class="recx-source-row"><span class="recx-source">Flow State</span><a class="recx-source-link" href="https://www.flowstate.fm/p/greg-foat-6b2">view source &rarr;</a></div><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=dd-JE_t9_BQ"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--blue"><div class="recx-num">REC 03</div><h4 class="recx-artist">Eli G</h4><div class="recx-track">my soul loves yours</div><span class="recx-genre"><span class="recx-note">&#9834;</span> soul-sample rap</span><p class="recx-blurb">Eli G built this album almost entirely from sample loops, deploying sped-up soul the way Kanye and Just Blaze did on The Blueprint. Sampled vocalists reside deep in the mix, emerging from under vinyl noise as if emanating from a radio behind a bedroom wall, while Eli G raps dry and close-up about a love falling apart, a couple with a wall between them.</p><div class="recx-card-foot"><div class="recx-source-row"><span class="recx-source">Shatter the Standards</span><a class="recx-source-link" href="https://www.shatterthestandards.com/p/album-review-my-soul-loves-yours">view source &rarr;</a></div><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=1P8d-vB8Pys"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--red"><div class="recx-num">REC 04</div><h4 class="recx-artist">D'Angelo &amp; Slingbaum</h4><div class="recx-track">Kamikazi</div><span class="recx-genre"><span class="recx-note">&#9834;</span> R&amp;B/Soul</span><p class="recx-blurb">Taken from Grand Theft Auto VI and recorded at Electric Lady Studios, where D'Angelo and the Soulquarians cut most of Voodoo in the late '90s. Almost all instruments are played by D'Angelo, apart from guitars and synths by writing partner Slingbaum, with drums by both Yussef Dayes and James Gadson.</p><div class="recx-card-foot"><div class="recx-source-row"><span class="recx-source">Soulpolitan</span><a class="recx-source-link" href="https://www.shatterthestandards.com/p/even-if-it-means-mine-and-your-life">view source &rarr;</a></div><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=Ni_qIEjagKQ"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--blue"><div class="recx-num">REC 05</div><h4 class="recx-artist">Andrew Tuttle &amp; Darren Cross</h4><div class="recx-track">AT/DC</div><span class="recx-genre"><span class="recx-note">&#9834;</span> Ambient Americana</span><p class="recx-blurb">Flow State frames this Australian banjo-and-synth collaboration as music that stretches the boundaries of ambient Americana. Tuttle plays banjo, Cross acoustic guitar and synth, with both on effects and mixing: the compositions are airy, the synths creating a big space for the banjo and guitar to resonate and linger.</p><div class="recx-card-foot"><div class="recx-source-row"><span class="recx-source">Flow State</span><a class="recx-source-link" href="https://www.flowstate.fm/p/across-the-horizon-ep-75-andrew-tuttle">view source &rarr;</a></div><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=hKZk71UqmCA"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--red"><div class="recx-num">REC 06</div><h4 class="recx-artist">Fuubutsushi</h4><div class="recx-track">Shiki</div><span class="recx-genre"><span class="recx-note">&#9834;</span> ambient jazz</span><p class="recx-blurb">a closer listen revisits the pandemic-era supergroup of M. Sage, Chris Jusell, Chaz Prymek and Patrick Shiroishi, who recorded one seasonally-inspired record per quarter over a year. A looser, contemporary American take on the ECM aesthetic, generally soothing and contemplative. The four seasonal EPs collected in the Shiki boxset are now available on vinyl for the first time.</p><div class="recx-card-foot"><div class="recx-source-row"><span class="recx-source">a closer listen</span><a class="recx-source-link" href="https://acloserlisten.substack.com/p/a-closer-listen-weekly-123">view source &rarr;</a></div><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=OWzDuxyISy4"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--blue"><div class="recx-num">REC 07</div><h4 class="recx-artist">Lorenzo Senni</h4><div class="recx-track">All Ages</div><span class="recx-genre"><span class="recx-note">&#9834;</span> pointillistic trance</span><p class="recx-blurb">Senni's first record in six years, out on Warp, draws directly on the straight-edge hardcore scene of his youth in Cesena, Italy. It extends the 'pointillistic trance' he began refining on Quantum Jelly, the synthesis-driven approach that grew out of his early glitch work in the Mego lineage.</p><div class="recx-card-foot"><div class="recx-source-row"><span class="recx-source">Tone Glow</span><a class="recx-source-link" href="https://toneglow.substack.com/p/tone-glow-248-lorenzo-senni">view source &rarr;</a></div><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=hnIi_eAgX3g"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--red"><div class="recx-num">REC 08</div><h4 class="recx-artist">SOB X RBE</h4><div class="recx-track">From the Land</div><span class="recx-genre"><span class="recx-note">&#9834;</span> Bay Area rap</span><p class="recx-blurb">The Vallejo group's first album together in seven years, down to three members after Lul G was sentenced to 21 years in 2023, with E-40 walking in to make a toast in the video. The four came up rapping into an iPhone piped through a PlayStation, representing the Country Club Crest neighborhood that Mac Dre had promised to put on the map.</p><div class="recx-card-foot"><div class="recx-source-row"><span class="recx-source">Shatter the Standards</span><a class="recx-source-link" href="https://www.shatterthestandards.com/p/album-review-from-the-land-by-sob">view source &rarr;</a></div><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=iamQepdxyFE"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--blue"><div class="recx-num">REC 09</div><h4 class="recx-artist">Hoavi</h4><div class="recx-track">After the Cyclone</div><span class="recx-genre"><span class="recx-note">&#9834;</span> minimalist ambient / electronic</span><p class="recx-blurb">Lamniformes calls this the kind of music that makes you want to place unlikely bets on Eastern Conference NBA playoff games while your life falls apart. Its mix of pitched percussion and repetitive woodwinds pulls hard toward Steve Reich, catnip for a self-professed sucker for minimalism.</p><div class="recx-card-foot"><div class="recx-source-row"><span class="recx-source">Lamniformes Cuneiform</span><a class="recx-source-link" href="https://lamniformes.substack.com/p/lamniformes-song-of-the-month-and">view source &rarr;</a></div><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=03kQzKjkUX4"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+        </div>
+        <div class="recx-carousel-foot"><button class="recx-arrow recx-prev" type="button" aria-label="Previous recommendations">&larr;</button><div class="recx-dots"></div><button class="recx-arrow recx-next" type="button" aria-label="Next recommendations">&rarr;</button><span class="recx-hint">drag to browse &rarr;</span></div>
+      </div>
+    </section>
+
+    <section class="numbered-section numbered-section--cool" id="s4">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <span class="section-title">Voice &amp; Culture</span><span class="xp"><button class="xp-btn" type="button" aria-expanded="false" aria-label="What is this section?">?</button><span class="xp-card" role="note">Personal essays from writers across cultural media, reflecting on how culture shapes identity, work, and daily life.</span></span>
+      </div>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Call &amp; Response with Michelle Mercer</span>
+        </div>
+        <h3 class="story-title"><a href="https://michellemercer.substack.com/p/still-listening">Still Listening</a></h3>
+        <p class="story-dek">Call &amp; Response uses Toni Morrison's audiobook practice as an entry point into what it actually means to trust your own voice: Morrison recorded her own books so they'd sound the way she heard them, slowing down to let each image settle. The piece argues that vocal authority isn't technique but integrity, the alignment of what you say with what you think and feel.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://michellemercer.substack.com/p/still-listening">Read on Call &amp; Response with Michelle Mercer →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">State of the Day</span>
+        </div>
+        <h3 class="story-title"><a href="https://stateoftheday.us/p/state-of-monday-the-great-american">The Great American Log-Off</a></h3>
+        <p class="story-dek">An essay examining how young Americans are stepping back from technology and digital convenience, moving away from the constant connectivity and automation that has dominated their lives. The piece explores a cultural shift toward rejecting the tech industry's promises of convenience and automation.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://stateoftheday.us/p/state-of-monday-the-great-american">Read on State of the Day →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Isabel Pabán Freed (Substack)</span>
+        </div>
+        <h3 class="story-title"><a href="https://isabel1000.substack.com/p/some-thoughts-about-contemporary">Some Thoughts About &quot;Contemporary Literature&quot;</a></h3>
+        <p class="story-dek">&quot;Contemporary literature&quot; as a category mostly reveals the anxieties of the people deploying it, not the state of the work itself. This Substack essay argues that the category is largely weaponized by online literary types to deride whatever publishers surface, while ignoring their own embeddedness in that system. The sharpest move: treating artistic &quot;goodness&quot; as a historical rather than objective or subjective phenomenon, so conventions can be disputed without dissolving into pure relativism.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://isabel1000.substack.com/p/some-thoughts-about-contemporary">Read on Isabel Pabán Freed (Substack) →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">A Different Lens - see floyd muse</span>
+        </div>
+        <h3 class="story-title"><a href="https://floydwebb.substack.com/p/how-fred-hampton-lived-a-deeper-history">How Fred Hampton Lived: A Deeper History</a></h3>
+        <p class="story-dek">Every December 4, the photos of Fred Hampton being carried out of that apartment circulate again. This piece refuses that frame. Writing from firsthand memory of Maywood, the author traces Hampton's leadership back through its roots: the Saturday breakfasts he organized for neighborhood kids who didn't have enough to eat, the two trips to the pool, the jobs he found for Black teenagers.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://floydwebb.substack.com/p/how-fred-hampton-lived-a-deeper-history">Read on A Different Lens - see floyd muse →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Thought Enthusiast</span>
+        </div>
+        <h3 class="story-title"><a href="https://adhocprojects.substack.com/p/getting-schooled-in-pleasure">Getting Schooled in Pleasure</a></h3>
+        <p class="story-dek">Thought Enthusiast profiles Birna Gustafsson, a sex educator whose work pushes back against the morality-first mode of media consumption — the TikTok reflex of assessing whether watching Love Island makes you a good or bad person. Gustafsson argues that impulse crowds out actual critical thinking, and she models a different approach: sitting with what a food challenge on a dating show reflects about our relationship to sex rather than policing the act of watching it.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://adhocprojects.substack.com/p/getting-schooled-in-pleasure">Read on Thought Enthusiast →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">mixed feelings</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.mixedfeelings.earth/p/origin-of-kimokawaii-youth-rebellion">How Kimokawaii Tells the Story of Youth Rebellion</a></h3>
+        <p class="story-dek">An exploration of how childlike aesthetics and unconventional lettering styles emerged in 1970s Japan as a form of youth rebellion against traditional authority, tracing the origins of kawaii culture to the disenchanted generation following failed student protests.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.mixedfeelings.earth/p/origin-of-kimokawaii-youth-rebellion">Read on mixed feelings →</a>
+        </div>
+      </article>
+      <button class="section-expand" type="button">see more ↓</button>
+    </section>
+
+    <section class="numbered-section recs-collapsed" id="s5">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <span class="section-title">Sound on Sight Video Archive</span><span class="xp xp--ember"><button class="xp-btn" type="button" aria-expanded="false" aria-label="What is this section?">?</button><span class="xp-card" role="note">One music video from the archive in each issue, ranging from a few months to sixty years old, with a short note on why it holds up.</span></span>
+      </div>
+      <div class="rec-feature">
+        <div class="rec-feature-video">
+          <div class="rec-overlay-wrap" data-yt-src="https://www.youtube.com/embed/rXUb4gdgpbI"><img class="rec-overlay-img" src="https://i.ytimg.com/vi/rXUb4gdgpbI/hqdefault.jpg" alt="" /><div class="rec-play-icon" aria-hidden="true">▶</div></div>
+        </div>
+        <div class="rec-meta">
+          <h3 class="rec-title">Jim WIlson — "Center Core Never More"</h3>
+          <div class="rec-via">Early 90s · instrumental rock</div>
+          <p class="rec-blurb">Jim Wilson plays guitar the way you'd expect from someone who spent years alongside Harvey Mandel and Rcollins: dense, exploratory, allergic to the tidy hook. &quot;Center Core Never More&quot; is the kind of early-90s instrumental that got buried under grunge, worth pulling back up for the way the tone keeps mutating under your ear.</p>
+        </div>
+      </div>
+      <button class="recx-toggle" type="button" aria-expanded="false"><span class="recx-toggle-label">see more from the vault</span><span class="recx-count">09</span></button>
+      <div class="recx-more">
+        <div class="recx-carousel">
+          <article class="recx-card recx-card--blue"><div class="recx-num">SOS 01</div><h4 class="recx-artist">The Stripes</h4><div class="recx-track">Ecstasy (Plattenküche)</div><span class="recx-genre"><span class="recx-note">&#9834;</span> 1980</span><p class="recx-blurb">The singer is Gabriele Kerner, three years short of '99 Luftballons.' The Stripes were her first band, formed in Hagen in 1979 and finished by 1982. The show is Plattenküche, a WDR variety hour with fountains, a filing cabinet that toppled every week, and a working kitchen where the co-host cooked dinner on air.</p><div class="recx-card-foot"><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=xTi3yGq4FUU"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--red"><div class="recx-num">SOS 02</div><h4 class="recx-artist">Portishead</h4><div class="recx-track">The Rip</div><span class="recx-genre"><span class="recx-note">&#9834;</span> 2008</span><p class="recx-blurb">Nick Uff, a gardener by trade, drew it frame by frame on 16mm without a storyboard, letting the film go where it took itself. That scratchy hand-made animation sits over an arpeggio Adrian Utley couldn't get a sequencer to play, so he recorded the notes one at a time and edited them into the loop.</p><div class="recx-card-foot"><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=kBOaLjtR4mw"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--blue"><div class="recx-num">SOS 03</div><h4 class="recx-artist">Plastic Rap</h4><div class="recx-track">Frieda</div><span class="recx-genre"><span class="recx-note">&#9834;</span> 1980 · downtown video art</span><p class="recx-blurb">Before Tom Rubnitz became downtown New York's patron saint of camp, he helped make this: a performer named Frieda rapping backed by a chorus line of dolls, production values scraping the floor on purpose. 'Plastic Rap' is Lower Manhattan circa 1980 deciding that cheap and ridiculous could be an aesthetic, not a limitation.</p><div class="recx-card-foot"><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=eZTLlGwJmqE"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--red"><div class="recx-num">SOS 04</div><h4 class="recx-artist">Ludacris</h4><div class="recx-track">Get Back</div><span class="recx-genre"><span class="recx-note">&#9834;</span> 2004 · Southern hip-hop</span><p class="recx-blurb">Spike Jonze gives Ludacris a pair of prosthetic Popeye arms and aims them at a man who won't observe bathroom etiquette. Interestingly enough, the man is Fatlip, the Pharcyde rapper whom Jonze had filmed four years earlier narrating the worst day of his life. In 2004, he is still the one getting hit.</p><div class="recx-card-foot"><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=5yt849wJyVk"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--blue"><div class="recx-num">SOS 05</div><h4 class="recx-artist">Mother's Ruin</h4><div class="recx-track">Lost in Town</div><span class="recx-genre"><span class="recx-note">&#9834;</span> 1981 · Swiss punk</span><p class="recx-blurb">Zürich, 1981. Mother's Ruin had been going since 1978, early enough that Swiss punk barely existed, and director Paul Grau shot 'Lost in Town' for the 'Want More' LP while the scene was still inventing itself. Snarl from a country nobody files under snarl.</p><div class="recx-card-foot"><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=qspZP3-xAPU"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--red"><div class="recx-num">SOS 06</div><h4 class="recx-artist">Dorothy Fuzz</h4><div class="recx-track">1 2 3 Understand Me</div><span class="recx-genre"><span class="recx-note">&#9834;</span> 2025 · psych-pop</span><p class="recx-blurb">Out of Los Angeles, Dorothy Fuzz stack sweet vocal harmonies over trippy psych and title the album 'Mad Art For A Mad Age,' which about covers it. '1 2 3 Understand Me' keeps reaching for connection and dissolving into haze before it can close the gap. Sunshine on top, something woozier underneath.</p><div class="recx-card-foot"><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=CKzmA2-ehJ8"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--blue"><div class="recx-num">SOS 07</div><h4 class="recx-artist">UNKLE</h4><div class="recx-track">Rabbit In Your Headlights</div><span class="recx-genre"><span class="recx-note">&#9834;</span> 1998 · trip-hop</span><p class="recx-blurb">Jonathan Glazer sends a man stumbling through a tunnel, getting hit by cars over and over, muttering Thom Yorke's looped prayer. Each impact lands harder than the last until the final one doesn't. UNKLE and DJ Shadow built the track from dread and strings; Glazer turned it into a parable that earns its resurrection.</p><div class="recx-card-foot"><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=kEqGdGAgAjw"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--red"><div class="recx-num">SOS 08</div><h4 class="recx-artist">Fat Lip</h4><div class="recx-track">What's Up Fatlip</div><span class="recx-genre"><span class="recx-note">&#9834;</span> 2000 · alternative hip-hop</span><p class="recx-blurb">Spike Jonze films it like a pratfall in slow motion: Fat Lip narrating his own worst day, every small humiliation landing square on the beat. It's tragi-comedy played dead straight, an itemized series of humiliations played with a stand-up's timing. The Pharcyde's sharpest tongue turns self-loathing into the funniest, saddest three minutes the West Coast underground ever produced.</p><div class="recx-card-foot"><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=WotkQ6vFuGw"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+          <article class="recx-card recx-card--blue"><div class="recx-num">SOS 09</div><h4 class="recx-artist">Marina Voica</h4><div class="recx-track">Common People</div><span class="recx-genre"><span class="recx-note">&#9834;</span> 1996 · Romanian pop</span><p class="recx-blurb">A Romanian pop grande dame, who'd spent five decades exploring the outer boundaries of samba, soul, and disco-pop, takes Pulp’s  'Common People' and sings it in her own language. The pairing is the pleasure: a voice raised on the state airwaves wrapping itself around a Britpop anthem about class.</p><div class="recx-card-foot"><div class="recx-foot-actions"><a class="recx-watch" href="https://www.youtube.com/watch?v=7YqZWBAIcUY"><span class="recx-yt">&#9654;</span> Watch on YouTube</a></div></div></article>
+        </div>
+        <div class="recx-carousel-foot"><button class="recx-arrow recx-prev" type="button" aria-label="Previous videos">&larr;</button><div class="recx-dots"></div><button class="recx-arrow recx-next" type="button" aria-label="Next videos">&rarr;</button><span class="recx-hint">drag to browse &rarr;</span></div>
+      </div>
+    </section>
+
+    <section class="numbered-section numbered-section--rail" id="s6" aria-labelledby="s6-title" aria-describedby="s6-intro">
+      <div class="section-header">
+        <span class="section-num">06</span>
+        <span class="section-title" id="s6-title">The Christmas Canon is Closed?</span>
+        <span class="ri-count">6 pieces</span>
+        <div class="ri"><p class="ri-text" id="s6-intro">Christmas music takes up a significant chunk of the charts&#x27; real estate during December (and, increasingly, mid to late November), but, increasingly, these are the same dozen or so songs that are recycled year after year. In some ways, this is emblematic of a musical era that is increasingly defined by the nostalgia of catalog music (and the unwillingness of the labels and catalog owners to take chances on new music). The pieces below dig into this phenomenon, and speculate on what the future of Christmas’ past looks like in the AI era.</p></div>
+      </div>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Stat Significant</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.statsignificant.com/p/6-culture-trends-james-bond-wham">Are There No New Christmas Songs?</a></h3>
+        <p class="story-dek">Count the days each song spends on Spotify's Top 100 chart, and the &quot;Mount Rushmore of Christmas music&quot; comes out as Mariah Carey, Brenda Lee, Wham! and Bobby Helms. Daniel Parris runs that count for Stat Significant, in one item of its weekly 6 Culture Trends roundup. Nearly every song on the list is at least 12 years old. Has the canon gone stagnant? Parris's short answer is yes. Sia's &quot;Snowman&quot; is one of the handful of songs from the past decade to hold a lasting place on the streaming charts. Parris leaves open whether the pre-Spotify favorites settle into permanent incumbency or newer songs slowly push them out.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.statsignificant.com/p/6-culture-trends-james-bond-wham">Read on Stat Significant →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Hypebot</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.hypebot.com/lalus-corner-the-christmas-playlist-is-closed/">Lalu's Corner: The Christmas Playlist Is Closed</a></h3>
+        <p class="story-dek">Sam Fender covers the Rolling Stones' &quot;You Can't Always Get What You Want&quot; for a John Lewis advert, backed by a children's choir from his old school and the Easington Colliery Band on brass. In a Hypebot column, music and brand partnership agent Lauren Thackray counts it a Christmas No. 1 contender. Covering a song everyone knows, Thackray says, is a well-worn route into Christmas. The UK plays the same records every December, and the most recent British song to join them is Leona Lewis's &quot;One More Sleep,&quot; from 2013. A new Christmas song is &quot;up against decades of memories,&quot; Thackray writes. With this single, in Thackray's account, John Lewis is doing &quot;what a label used to do on release day: the formats, the retail, the timing.&quot;</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.hypebot.com/lalus-corner-the-christmas-playlist-is-closed/">Read on Hypebot →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Stat Significant</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.statsignificant.com/p/6-culture-trends-godzilla-mariah">Mariah Carey's 'All I Want for Christmas Is You' and the Playlist-ification of Christmas Music</a></h3>
+        <p class="story-dek">Before 2019, &quot;All I Want for Christmas Is You&quot; had never reached No. 1 on the Hot 100. Now it reliably takes the top spot every season. In a single year, its streams and downloads earned Carey an estimated $3.2 million in songwriting and music royalties. In another item from the weekly Stat Significant roundup, Daniel Parris says much of the song's late bloom seems to come from the playlist-ification of Christmas music. Parris calls the trade-off &quot;the stagnation of Christmas culture&quot;: lock the favorites into playlists that barely change, and the biggest songs only get bigger, leaving little room for anything new.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.statsignificant.com/p/6-culture-trends-godzilla-mariah">Read on Stat Significant →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">NPR</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.npr.org/2025/12/24/nx-s1-5637477/christmas-songs-year-after-year">Why do we hear the same Christmas songs year after year?</a></h3>
+        <p class="story-dek">Walter Afanasieff, Mariah Carey's songwriting partner, told Billboard in 2014 that in the mid-1990s &quot;there was nobody who did new, big Christmas songs.&quot; Rahul Mukherjee's NPR explainer follows their song from modest success to streaming fixture; it is still the youngest in the top 10 of Billboard's all-time Holiday 100. Here the playlist effect Parris describes gets numbers. A song stays on a popular Spotify playlist for up to 200 days on average, according to the National Bureau of Economic Research. On a holiday playlist, per Chartmetric, it stays as long as six years. In 2023, Brenda Lee's &quot;Rockin' Around the Christmas Tree&quot; got a label push for its 65th anniversary, and for a couple of weeks it dethroned Carey at the top of the Hot 100.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.npr.org/2025/12/24/nx-s1-5637477/christmas-songs-year-after-year">Read on NPR →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">NPR</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.npr.org/2024/12/18/nx-s1-5230470/pop-charts-watch-christmas-classics-mariah-carey">The season of Christmas songs is here. Will the classics make room for anything new?</a></h3>
+        <p class="story-dek">By late 2024, Billboard's Holiday 100 had run 71 times, and &quot;All I Want for Christmas Is You&quot; had topped 63 of them. Writing for NPR, Stephen Thompson found that a quarter of the chart's songs had charted in every week of its existence. That week's Holiday 100 carried only two 2024 songs: Laufey's &quot;Christmas Magic&quot; at No. 53, and a &quot;White Christmas&quot; that pairs a long-dead Bing Crosby with V of BTS. Thompson writes that streaming algorithms feed listeners music they've already streamed, creating a &quot;doom loop&quot; that sets a high bar for anything new. Kelly Clarkson's 2013 &quot;Underneath the Tree,&quot; one of the recent songs slowly gaining steam, had never risen higher than No. 11.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.npr.org/2024/12/18/nx-s1-5230470/pop-charts-watch-christmas-classics-mariah-carey">Read on NPR →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Billboard</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.billboard.com/pro/suno-launches-holiday-music-ai-remixing-tool/">Suno Launches AI Remixing for Holiday Music</a></h3>
+        <p class="story-dek">Suno's AI remix tool for holiday music includes &quot;Jingle Bells,&quot; &quot;Silent Night&quot; and &quot;The Twelve Days of Christmas.&quot; A Suno representative told Billboard's Kristin Robinson that the holiday songs on offer so far are all in the public domain, and Robinson notes that the 40 songs' music and lyrics are no longer protected, so no one is paid for their use. Suno's stated aim is to let fans rework songs by artists who opt in and get paid; for now, only the oldest layer of the canon is on the table. Users can cover a carol, rewrite its lyrics, mash two songs together or sample it. The tool beats Udio, Spotify and KLAY to remixing, even as Universal and Sony are still suing Suno for copyright infringement.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.billboard.com/pro/suno-launches-holiday-music-ai-remixing-tool/">Read on Billboard →</a>
+        </div>
+      </article>
+      <button class="section-expand" type="button">see more ↓</button>
+    </section>
+
+    <section class="numbered-section recs-collapsed" id="sx">
+      <div class="section-header">
+        <span class="section-num">07</span>
+        <span class="section-title">Storylines</span><span class="xp xp--ember"><button class="xp-btn" type="button" aria-expanded="false" aria-label="What is this section?">?</button><span class="xp-card" role="note">Standalone features that follow one story in full. Each gathers the coverage as it appeared, annotated and in sequence, with a written introduction.</span></span>
+      </div>
+      <div class="rec-feature">
+        <div class="rec-feature-video" style="padding:0;border:none;background:none;"><img class="recx-card-img" style="width:100%;margin:0;border:1.5px solid var(--ink);" src="assets/web/collections-ai-composition-detection-watchmen-3e560629.jpg" alt="" /></div>
+        <div class="rec-meta">
+          <h3 class="rec-title">Watching the Watchmen: On AI Composition and Detection</h3>
+          <div class="rec-via">21 articles &middot; story collection</div>
+          <p class="rec-blurb">After AI slop overwhelmed their services, the platforms struck back, with Substack releasing an AI detection tool and LinkedIn adding a button that lets users report slop. Whether this was good stewardship or evidence of a witch hunt is an open question, and we dive into the debate with 21 articles that wrestle with how we value AI (and human) writing.</p>
+          <a class="sx-open" href="collections/ai-composition-detection.html">Open the collection &rarr;</a>
+        </div>
+      </div>
+      <button class="recx-toggle" type="button" aria-expanded="false"><span class="recx-toggle-label">see more storylines</span><span class="recx-count">04</span></button>
+      <div class="recx-more">
+        <div class="recx-carousel">
+          <article class="recx-card recx-card--blue"><img class="recx-card-img" src="assets/web/collections-fenix-flexins-rubberz-cover-94277aca.jpg" alt="" /><h4 class="recx-artist">Me and the Devil: Fenix Flexin's AI Authorship Fight</h4><div class="sx-count">11 articles &middot; story collection</div><p class="recx-blurb">Maybe Fenix Flexin won't be remembered as the Elvis Presley of AI music, but his track &quot;Rubberz&quot;, which delivers street-rap verses over '80s synth-pop, reached the Hot 100, drew months of accusations, and ballooned into one of the biggest stories of 2026. We track the story's twists and turns, and consider where we're going (and where we've been).</p><div class="recx-card-foot"><a class="sx-open" href="collections/fenix-flexins-rubberz.html">Open the collection &rarr;</a></div></article>
+          <article class="recx-card recx-card--red"><img class="recx-card-img" src="assets/web/collections-the-summer-of-nostalgia-nostalgia-ef0714ee.jpg" alt="" /><h4 class="recx-artist">2026, the Summer of Nostalgia</h4><div class="sx-count">16 articles &middot; story collection</div><p class="recx-blurb">Between a billion dollar Michael Jackson biopic, a blockbuster Madonna album, and the return of &quot;Wonderwall&quot; and &quot;Mr. Brightside&quot; to the charts, 2026 could be defined not so much by what we created, but by what we remembered. We survey the landscape, and consider what it means when culture turns into a hall of mirrors.</p><div class="recx-card-foot"><a class="sx-open" href="collections/the-summer-of-nostalgia.html">Open the collection &rarr;</a></div></article>
+          <article class="recx-card recx-card--blue"><img class="recx-card-img" src="assets/web/collections-the-onset-of-the-ai-remix-era-ai-remix-era-cover-92d3f9f9.jpg" alt="" /><h4 class="recx-artist">The Onset of the AI Remix Era</h4><div class="sx-count">11 articles &middot; story collection</div><p class="recx-blurb">For years, the labels sued to stop fans from generating AI covers of licensed content, and then Universal and Spotify signed the deal for a tool that does just that. Beneath the product announcement lies the story of how billion dollar catalog acquisitions have created incentives for the industry to recycle the catalog rather than invest in new music.</p><div class="recx-card-foot"><a class="sx-open" href="collections/the-onset-of-the-ai-remix-era.html">Open the collection &rarr;</a></div></article>
+          <article class="recx-card recx-card--red"><img class="recx-card-img" src="assets/web/collections-miles-davis-centennial-cover-4620f707.jpg" alt="" /><h4 class="recx-artist">Don't Look Back: Miles Davis at 100</h4><div class="sx-count">10 articles &middot; story collection</div><p class="recx-blurb">Miles was the avatar of cool who kept detonating his own styles, a privileged Black artist who declined every story offered to him about privilege or suffering, and both an undeniable genius and a man who hurt others, particularly women. And a hundred years on, he remains a mystery and a contradiction, which is probably what he would've wanted.</p><div class="recx-card-foot"><a class="sx-open" href="collections/miles-davis-centennial.html">Open the collection &rarr;</a></div></article>
+        </div>
+        <div class="recx-dots"></div>
+      </div>
+    </section>
+
+    <section class="numbered-section numbered-section--cool numbered-section--rail" id="s7" aria-labelledby="s7-title" aria-describedby="s7-intro">
+      <div class="section-header">
+        <span class="section-num">08</span>
+        <span class="section-title" id="s7-title">AI Accepts Its Flowers</span>
+        <span class="ri-count">8 pieces</span>
+        <div class="ri"><p class="ri-text" id="s7-intro">There’s a good case to be made that the objection to AI-generated art has always been more political than aesthetic. Recently, AI-generated music won a Korean music chart show, while two of the three winners of Canada&#x27;s CBC Literary Prizes were flagged as AI-written by the detector Pangram. It brings up an interesting question: when considering the value of art, what’s more important – the author, the process, or the end result?</p></div>
+      </div>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Zinstrel - AI Music Culture &amp; Analysis</span>
+        </div>
+        <h3 class="story-title"><a href="https://zinstrel.substack.com/p/an-ai-voice-beat-k-pop-titans-on">An AI Voice Beat K-Pop Stars on Live TV</a></h3>
+        <p class="story-dek">No singer came out to accept the trophy. Meomuru's ballad &quot;The Adult I Dreamed Of&quot; beat HYBE groups ILLIT and TXT for first place on Inkigayo, SBS's weekly K-pop show, on Nov. 29. The hosts closed the broadcast with the track playing. Marcus Lawrence reports for Zinstrel that Meomuru is the project of Glorywave, two veteran ballad writers who planned the song and wrote the lyrics while Suno generated the melody and vocals. Glorywave says it still gets paid when listeners stream the recording, but The Korea Daily reports that the song can't be registered with the Korea Music Copyright Association to collect songwriting royalties.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://zinstrel.substack.com/p/an-ai-voice-beat-k-pop-titans-on">Read on Zinstrel - AI Music Culture &amp; Analysis →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Vice</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.vice.com/en/article/k-pop-star-slams-ai-generated-songs-being-rewarded-at-awards-shows/">K-Pop Star Slams AI-Generated Songs Being Rewarded at Awards Shows</a></h3>
+        <p class="story-dek">&quot;Am I the only one who just feels so sorry for the artists who have worked so hard?&quot; The K-pop singer Kim Jae-joong posted that question while calling out South Korean music shows for awarding AI-generated songs, Caleb Catlin reports for Vice. Next to Marcus Lawrence's Zinstrel report on Meomuru's Inkigayo win, Kim's objection reads as one about the artists who work without AI and get slighted anyway. Catlin pairs it with another fight over where artists get counted: some of the biggest Korean agencies declined to submit music to the Grammys' new Asian Pop Performance category, in solidarity with BTS, who wanted to compete in the general field.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.vice.com/en/article/k-pop-star-slams-ai-generated-songs-being-rewarded-at-awards-shows/">Read on Vice →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Discordia Review</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.discordiareview.com/p/cbc-prize-winning-poem-story-ai-pangram">CBC Prize-winning poem AND short story flag as 100% AI</a></h3>
+        <p class="story-dek">Two of the three 2026 CBC Literary Prize winners flag as 100 percent AI on the detector Pangram, Discordia Review reports: Adam Keith Johnston's poem &quot;The Hydrangea&quot; and Larah Luna's story &quot;A Season of Crows.&quot; Both pieces came out of more than 3,100 submissions, two reading committees and a jury. Discordia also points to the winners' thin publishing histories, and concedes that most of its evidence is circumstantial if Pangram isn't treated as the final word. Johnston denies using AI and calls the poem &quot;entirely my own work.&quot; Anonymized judging, Johnston had hoped, would give amateurs a shot alongside established writers. Pangram reads the nonfiction winner, Jenna Timmons-Oikawa, as 100 percent human.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.discordiareview.com/p/cbc-prize-winning-poem-story-ai-pangram">Read on Discordia Review →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Woman of Letters</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.woman-of-letters.com/p/expert-judges-prefer-ai-writers-over">Expert judges prefer AI writing</a></h3>
+        <p class="story-dek">Naomi Kanakia counts eight months of AI scandals in the writing world, from the Commonwealth prize to a yanked seven-figure book deal, with much of the argument centered on Pangram, the detector that flagged two CBC winners. Critics call the tool racially biased because many of the accused are non-white; Kanakia relays a theory that the pattern comes from who gets checked. Then the Woman of Letters essay grants the premise: suppose the accused did use AI. In that case, expert judges fairly picked those entries out of thousands, and the AI won. Panning the writing afterward, Kanakia says, is motivated reasoning, since the disgust is &quot;all about the process that created the piece.&quot; Kanakia expects contest administrators to start quietly running finalists through Pangram, and admits to having quietly used it already.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.woman-of-letters.com/p/expert-judges-prefer-ai-writers-over">Read on Woman of Letters →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">The New York Times</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.nytimes.com/interactive/2026/10/22/business/media/ai-music-streaming-spotify-apple-music.html">Would You Listen to A.I. Music? Maybe You Already Do.</a></h3>
+        <p class="story-dek">Emily Stamatis, a Denver mother of three, made a country song credited to Diane Butler her anthem and sent it around, until friends told her the song was AI. TikTok and Instagram labeled the song as AI; Apple Music and Spotify didn't. Keith Collins checks nine platforms for The New York Times and finds few options for a listener who wants to know: Bandcamp alone bans AI music, Tidal alone has a setting to hide it, and Spotify badges only artists whose whole identity is AI-made. In a Deezer-commissioned survey of 9,000 people, 97 percent couldn't tell AI from human-made music. Stamatis quit the song, then went back to it days later and felt the same.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.nytimes.com/interactive/2026/10/22/business/media/ai-music-streaming-spotify-apple-music.html">Read on The New York Times →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Zinstrel</span>
+        </div>
+        <h3 class="story-title"><a href="https://zinstrel.substack.com/p/the-charts-are-making-a-critical">The Charts Are Making a Critical Mistake</a></h3>
+        <p class="story-dek">When Auto-Tune became inescapable after &quot;Believe,&quot; nobody proposed an asterisk next to Cher's No. 1. Zinstrel's Marcus Lawrence turns that history against the chart rules that spread from Sweden to Australia between January and August 2026, each asking whether a song is human enough to count. A chart exists to report what people bought and heard, Lawrence writes, and a test like that passes judgment on the thing being measured. Jacub's &quot;Jag vet, du är inte min&quot; topped Spotify's Swedish chart before IFPI Sweden ruled it ineligible as mainly AI-generated; SIQA classed the same track as AI-Assisted. Lawrence would rather charts police conduct, as SIQA's AI Music Top 100 does: no cloned voices, no manipulated engagement, no fraudulent metadata.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://zinstrel.substack.com/p/the-charts-are-making-a-critical">Read on Zinstrel →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Discordia Review</span>
+        </div>
+        <h3 class="story-title"><a href="https://www.discordiareview.com/p/thelyson-orelien-ai-plagiarism-novel">The feelgood literary novel of the season was (allegedly) AI-generated</a></h3>
+        <p class="story-dek">Thélyson Orélien's C'était ça ou mourir, a French-language novel about a Haitian migrant's journey to Canada, had already won the FNAC prize. Then an account called Balance ton Claude, citing Pangram, accused the Montreal author of writing it with AI. Discordia Review, working from critic Samuel Mercier's account, follows the fight: the far right seized on it, and online liberals answered that the accusers were racists. Readers also dug up a 2013 La Presse piece that Mercier says Orélien copied from a Philippine newspaper through Google Translate. Naomi Kanakia weighed claims that Pangram is racially biased; here the racism charge lands on Orélien's accusers, and Discordia watches it turn into a political fight. Orélien's publisher, Grasset, called the allegations libellous.</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://www.discordiareview.com/p/thelyson-orelien-ai-plagiarism-novel">Read on Discordia Review →</a>
+        </div>
+      </article>
+      <article class="story">
+        <div class="story-meta">
+          <span class="story-source">Zinstrel</span>
+        </div>
+        <h3 class="story-title"><a href="https://zinstrel.substack.com/p/you-need-more-than-just-a-song-in">You Need More Than Just a Song in This AI Contest</a></h3>
+        <p class="story-dek">The AI Song Contest won't take a song on its own. Every entry needs a Process Document, five sections of roughly 250 words each on what the AI did and what the people did. For Zinstrel, Marcus Lawrence traces the paperwork back to the contest's start as a research question at the Dutch broadcaster VPRO. VPRO recruited researchers from ISMIR, the academic music-information-retrieval community, to build the first rubric, with questions on how AI entered each team's workflow. The ban on prompt-to-song-only entries came later, after submissions jumped from 65 to 155 in a single year. Raina Murnak, a University of Miami professor who sang in the band Auditory Nerve, admits the paperwork takes people out of the running, but says, &quot;That document is so important to understand the process.&quot;</p>
+        <div class="story-foot">
+          <a class="story-cta" href="https://zinstrel.substack.com/p/you-need-more-than-just-a-song-in">Read on Zinstrel →</a>
+        </div>
+      </article>
+      <button class="section-expand" type="button">see more ↓</button>
+    </section>
+
+  </main>
+
+  <!-- ===== RIGHT RAIL ================================== -->
+  <aside class="rail rail-right">
+    <div class="rail-header" id="m-music">
+      <img class="rail-icon" src="assets/icons/music-b-cassette-red.png" alt="" aria-hidden="true" />
+      <div class="rail-title">music news<span class="xp xp--right"><button class="xp-btn" type="button" aria-expanded="false" aria-label="What is this section?">?</button><span class="xp-card" role="note">Short headlines covering artist activity, including new releases, tours, reunions, and obituaries.</span></span></div>
+    </div>
+    <div class="rail-item">
+      <a class="rail-headline" href="https://pitchfork.com/story/mariah-carey-to-sing-national-anthem-at-super-bowl-2027/">Mariah Carey to Sing Super Bowl Anthem</a>
+      <div class="rail-source">Pitchfork News Feed</div>
+      <span class="tag">Artist news/profiles</span>
+    </div>
+    <div class="rail-item">
+      <a class="rail-headline" href="https://www.billboard.com/pro/bad-bunny-leads-2026-global-tour-rankings-bandsintown-report/">Bad Bunny leads 2026 global tour rankings</a>
+      <div class="rail-source">Billboard Pro</div>
+      <span class="tag">Tour announcements</span>
+    </div>
+    <div class="rail-item">
+      <a class="rail-headline" href="https://www.rollingstone.com/music/music-news/beck-2027-tour-dates-ride-lonesome-1235672220/">Beck Announces 2027 North American Tour</a>
+      <div class="rail-source">Rolling Stone Feed</div>
+      <span class="tag">Tour announcements</span>
+    </div>
+    <div class="rail-item">
+      <a class="rail-headline" href="https://www.billboard.com/music/rb-hip-hop/asap-rocky-fkin-problems-diamond-drake-2-chainz-kendrick-1236399489/">A$AP Rocky Earns First Diamond Single</a>
+      <div class="rail-source">Billboard Feed</div>
+      <span class="tag">Artist news/profiles</span>
+    </div>
+    <div class="rail-item rail-item--extra">
+      <a class="rail-headline" href="https://www.rollingstone.com/music/music-news/newjeans-duo-new-album-2027-1235672456/">NewJeans Returns as Duo With 2027 Album</a>
+      <div class="rail-source">Rolling Stone Feed</div>
+      <span class="tag">Artist news/profiles</span>
+    </div>
+    <div class="rail-item rail-item--extra">
+      <a class="rail-headline" href="https://www.digitalmusicnews.com/2026/12/08/jay-z-super-bowl-halftime-show-additional-performers/">Jay-Z Super Bowl LXI halftime show lineup</a>
+      <div class="rail-source">Digital Music News</div>
+      <span class="tag">Tour announcements</span>
+    </div>
+    <div class="rail-item rail-item--extra">
+      <a class="rail-headline" href="https://pitchfork.com/story/jack-white-adds-2027-tour-dates/">Jack White Adds 2027 Tour Dates</a>
+      <div class="rail-source">Pitchfork News Feed</div>
+      <span class="tag">Tour announcements</span>
+    </div>
+    <div class="rail-item rail-item--extra">
+      <a class="rail-headline" href="https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/">Backstreet Boys Add O2 Residency Dates</a>
+      <div class="rail-source">Billboard Feed</div>
+      <span class="tag">Tour announcements</span>
+    </div>
+    <div class="rail-item rail-item--extra">
+      <a class="rail-headline" href="https://stereogum.com/2529477/kevin-godley-of-10cc-and-godley-creme-dead-at-81/news/">Kevin Godley of 10cc dead at 81</a>
+      <div class="rail-source">Stereogum Feed</div>
+      <span class="tag">Artist news/profiles</span>
+    </div>
+    <div class="rail-item rail-item--extra">
+      <a class="rail-headline" href="https://www.billboard.com/music/chart-beat/harry-styles-stadium-tour-australia-surges-aria-charts-1236399652/">Harry Styles' Australia Stadium Tour Announced</a>
+      <div class="rail-source">Billboard Feed</div>
+      <span class="tag">Tour announcements</span>
+    </div>
+    <button class="rail-see-more" type="button">See more ↓</button>
+    <div class="rail-header rail-header--secondary" id="m-quote">
+      <img class="rail-icon" src="assets/icons/quote-e-megaphone.png" alt="" aria-hidden="true" />
+      <div class="rail-title">Wisdom<span class="xp xp--ember xp--right"><button class="xp-btn" type="button" aria-expanded="false" aria-label="What is this section?">?</button><span class="xp-card" role="note">One quotation in each issue, drawn from writers, musicians, and other thinkers, with name and year.</span></span></div>
+    </div>
+    <div class="rail-pullquote">
+      <blockquote>"It is easier to imagine an end to the world than an end to capitalism."</blockquote>
+      <cite>Mark Fisher · 2009</cite>
+    </div>
+    </aside>
+
+  <!-- Mobile-only: divider between center column and stacked rails -->
+  <div class="more-divider">
+    <div class="more-divider-title">More from Today</div>
+    <div class="more-divider-sub"><a href="#m-industry">Industry</a> · <a href="#m-music">Music</a> · <a href="#m-archives">Archives</a> · <a href="#m-quote">Quote</a></div>
+  </div>
+
+</div>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="slice-footer">
+  <div class="footer-inner">
+    <div class="pub">
+      <span class="brand-mark">sound signal</span> · <span class="org">Third Bridge Creative</span>
+    </div>
+    <div class="foot-links"><a href="#top">back to top ↑</a><a href="about.html">about</a></div>
+    <div class="foot-right">Issue 275 · December 9, 2026</div>
+  </div>
+</footer>
+
+<script>
+  // Numbered-section see-more: toggle .expanded to reveal stories 3+.
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.section-expand');
+    if (!btn) return;
+    const section = btn.closest('.numbered-section');
+    const expanded = section.classList.toggle('expanded');
+    btn.textContent = expanded ? 'see less ↑' : 'see more ↓';
+  });
+
+  // Top-reads expander (mobile, <960px): reveal the also cards hidden past the
+  // first. Toggles .top-reads-expanded on .center; desktop keeps all visible.
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.top-reads-expand');
+    if (!btn) return;
+    const center = document.querySelector('.center');
+    if (!center) return;
+    const on = center.classList.toggle('top-reads-expanded');
+    btn.textContent = on ? 'fewer top reads ↑' : 'more top reads ↓';
+  });
+
+  // Music News rail see-more: toggle .expanded on the parent rail to reveal
+  // rail-item--extra entries (rendered but hidden by CSS).
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.rail-see-more');
+    if (!btn) return;
+    const rail = btn.closest('.rail');
+    if (!rail) return;
+    const expanded = rail.classList.toggle('expanded');
+    btn.textContent = expanded ? 'See less ↑' : 'See more ↓';
+  });
+
+  // Nav active-state tracking (scroll-spy). Order-agnostic: computes the
+  // active section from live bounding-rect positions, so it stays correct
+  // after the <960px flex reorder (where DOM order ≠ visual order — the old
+  // IntersectionObserver, which picked the first *DOM-order* intersecting
+  // section, lit the wrong/multiple chips there). The active section is the
+  // last one whose top has passed just below the sticky nav line — i.e. the
+  // section with the greatest top still above the line — with the visually
+  // topmost section as the at-top fallback. The static `active` class on the
+  // first nav-item is the initial state until this first runs.
+  (() => {
+    const sections = [...document.querySelectorAll('.numbered-section[id]')];
+    const navItems = [...document.querySelectorAll('.nav-item[href^="#s"]')];
+    if (!sections.length || !navItems.length) return;
+    const setActive = (id) => navItems.forEach(item =>
+      item.classList.toggle('active', item.getAttribute('href') === '#' + id));
+    const activeLine = () => {
+      // The line is where an anchored section LANDS: its scroll-margin-top (156px
+      // desktop / 56px mobile — each clears the sticky stack). Read it live from a
+      // section so desktop and mobile are both correct without branching on width.
+      // +1px slack so the just-clicked section (whose top === its scroll-margin-top)
+      // counts as above the line — fixes the desktop off-by-one where the spy line
+      // (nav.bottom + 8 = 142px) fell 14px short of the 156px landing, leaving the
+      // underline on the previous section.
+      const sm = parseFloat(getComputedStyle(sections[0]).scrollMarginTop) || 0;
+      return sm + 1;
+    };
+    let ticking = false;
+    const updateNav = () => {
+      ticking = false;
+      const line = activeLine();
+      let active = null, activeTop = -Infinity;   // last section above the line
+      let first = null, firstTop = Infinity;        // visually topmost (fallback)
+      for (const s of sections) {
+        const top = s.getBoundingClientRect().top;
+        if (top < firstTop) { firstTop = top; first = s; }
+        if (top <= line && top > activeTop) { activeTop = top; active = s; }
+      }
+      setActive((active || first).id);
+    };
+    const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(updateNav); } };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    // Instant on click: light the clicked link's chip straight away instead of
+    // waiting for the scroll spy to catch up (or fight it) after the anchor jump.
+    navItems.forEach(item => item.addEventListener('click', () =>
+      setActive((item.getAttribute('href') || '').slice(1))));
+    updateNav();
+  })();
+
+  // Renumber section badges + end markers in visual (mobile) order below
+  // 960px. CSS counters follow document order, not flex order, so this is JS.
+  // On desktop visual order == document order, so the numbers are unchanged;
+  // data-mnum is still written (the [data-mnum]::after override is media-gated).
+  const mqMobile = window.matchMedia('(max-width: 960px)');
+  function renumberSections() {
+    const secs = [...document.querySelectorAll('.numbered-section')];
+    const ordered = mqMobile.matches
+      ? [...secs].sort((a, b) => (+getComputedStyle(a).order) - (+getComputedStyle(b).order))
+      : secs;
+    ordered.forEach((s, i) => {
+      const num = String(i + 1).padStart(2, '0');
+      const n = s.querySelector('.section-num');
+      if (n) n.textContent = num;
+      s.dataset.mnum = num;   // end markers read this via attr() at <960px
+    });
+  }
+  renumberSections();
+  mqMobile.addEventListener('change', renumberSections);
+
+  // Music-rec click-to-play: create a fresh iframe with autoplay=1 already
+  // in its initial src (carries the click gesture into YouTube cleanly) and
+  // replace the overlay with it. The YT src is read from data-yt-src; no
+  // iframe is in the DOM until this fires (saves a YT request on page load).
+  document.addEventListener('click', (e) => {
+    const wrap = e.target.closest('.rec-overlay-wrap');
+    if (!wrap) return;
+    const ytSrc = wrap.dataset.ytSrc;
+    if (!ytSrc) return;
+    const sep = ytSrc.includes('?') ? '&' : '?';
+    const iframe = document.createElement('iframe');
+    // Set every attribute — crucially allow="autoplay" — BEFORE the iframe
+    // navigates. Then insert it into the DOM, and only assign src LAST, while
+    // still synchronously inside this click handler. Assigning src to a
+    // detached iframe (or before allow is set) drops the user-activation /
+    // autoplay-permission context, so YouTube blocks the autoplay and, because
+    // autoplay=1 suppresses its own play button, leaves a dead black player.
+    iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+    iframe.setAttribute('allowfullscreen', '');
+    iframe.setAttribute('frameborder', '0');
+    iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    iframe.style.cssText = 'width:100%;height:100%;border:0;';
+    wrap.replaceWith(iframe);
+    iframe.src = ytSrc + sep + 'autoplay=1&playsinline=1';
+  });
+
+  // Outbound links open in a new tab: scan every <a href> on the page; if
+  // the resolved URL points to a different origin than the current page,
+  // set target="_blank" + rel="noopener noreferrer". Same-domain links
+  // (About, brand home) are skipped automatically. Runs once on parse.
+  document.querySelectorAll('a[href]').forEach(a => {
+    const href = a.getAttribute('href');
+    if (!href) return;
+    try {
+      const url = new URL(href, window.location.href);
+      if (url.origin !== window.location.origin) {
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+      }
+    } catch (e) { /* invalid URL — leave as-is */ }
+  });
+</script>
+
+<script>
+  const BRIEFING_DATE = '2026-12-09';
+  const PREV_DATE = '2026-12-07';
+  const NEXT_DATE = null;
+</script>
+<script>
+  /* Recs carousels (Music Recs #s3, Sound on Sight #s5): dots, prev/next arrows,
+     clickable dots, show-fewer toggle. Binds every section carrying a
+     .recx-carousel so both carousels get identical mechanics. */
+  document.querySelectorAll('.numbered-section').forEach(function(sec){
+    var car = sec.querySelector('.recx-carousel'); if(!car) return;
+    var dotsWrap = sec.querySelector('.recx-dots');
+    var toggle = sec.querySelector('.recx-toggle');
+    function cards(){ return Array.prototype.slice.call(car.querySelectorAll('.recx-card')); }
+    function step(){ var c = car.querySelector('.recx-card'); return c ? c.offsetWidth + 16 : car.clientWidth; }
+    function buildDots(){
+      if(!dotsWrap) return; dotsWrap.innerHTML = '';
+      cards().forEach(function(c, i){
+        var d = document.createElement('button');
+        d.type = 'button'; d.className = 'recx-dot' + (i === 0 ? ' on' : '');
+        d.setAttribute('aria-label', 'Go to recommendation ' + (i + 1));
+        d.addEventListener('click', function(){ car.scrollTo({ left: c.offsetLeft - car.offsetLeft, behavior: 'smooth' }); });
+        dotsWrap.appendChild(d);
+      });
+    }
+    function activeDot(){
+      if(!dotsWrap) return; var l = car.scrollLeft, best = 0, bd = 1e9;
+      cards().forEach(function(c, i){ var d = Math.abs(c.offsetLeft - car.offsetLeft - l); if(d < bd){ bd = d; best = i; } });
+      Array.prototype.forEach.call(dotsWrap.children, function(x, i){ x.classList.toggle('on', i === best); });
+    }
+    car.addEventListener('scroll', function(){ window.requestAnimationFrame(activeDot); });
+    var prev = sec.querySelector('.recx-prev'), next = sec.querySelector('.recx-next');
+    if(prev) prev.addEventListener('click', function(){ car.scrollBy({ left: -step(), behavior: 'smooth' }); });
+    if(next) next.addEventListener('click', function(){ car.scrollBy({ left: step(), behavior: 'smooth' }); });
+    if(toggle) toggle.addEventListener('click', function(){
+      var collapsed = sec.classList.toggle('recs-collapsed');
+      var lbl = toggle.querySelector('.recx-toggle-label');
+      if(lbl) lbl.textContent = collapsed ? 'see more recommendations' : 'see fewer recommendations';
+      toggle.setAttribute('aria-expanded', String(!collapsed));
+    });
+    buildDots();
+  });
+</script>
+<script>
+  // Rail explainers: click/tap pins, outside click + Esc close, one open at a time.
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('.xp-btn');
+    document.querySelectorAll('.xp[data-open]').forEach(function (x) {
+      if (!btn || x !== btn.parentElement) {
+        x.removeAttribute('data-open');
+        x.querySelector('.xp-btn').setAttribute('aria-expanded', 'false');
+      }
+    });
+    if (btn) {
+      var x = btn.parentElement;
+      var open = x.toggleAttribute('data-open');
+      btn.setAttribute('aria-expanded', String(open));
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.xp[data-open]').forEach(function (x) {
+        x.removeAttribute('data-open');
+        x.querySelector('.xp-btn').setAttribute('aria-expanded', 'false');
+      });
+    }
+  });
+</script>
+</body>
+</html>
